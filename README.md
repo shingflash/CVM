@@ -5,6 +5,7 @@
 > 中文预印本：[`paper/CVM_preprint_v1_zh.md`](paper/CVM_preprint_v1_zh.md) · English preprint：[`paper/CVM_preprint_v1_en.md`](paper/CVM_preprint_v1_en.md)
 > PDF：[中文](submission/CVM_preprint_v1_zh.pdf) · [English](submission/CVM_preprint_v1_en.pdf)
 > GitHub release：[`preprint-v1`](https://github.com/shingflash/CVM/releases/tag/preprint-v1) · 四平台提交包：[`submission/README.md`](submission/README.md)（平台上传需作者本人登录；链接待提交后补）
+> 声明：无特定资助；无利益冲突；生成式 AI 工具大量参与代码、分析和写作（详见论文 Declarations）；预印本采用 CC BY 4.0。
 
 CVM 探索一个想法：把模型的 token 从离散词表 id 改为**连续向量**，并让语言与多速率物理传感器信号共享这个接口。仓库记录我们已跑通的接口、物理测试台、受控实验、负结果和没做到的方向。
 
@@ -90,7 +91,7 @@ python paper/make_pdfs.py
 
 ## License
 
-代码采用 MIT（`LICENSE`）。论文预印本版权归作者所有，平台发布时选择许可证；建议 CC BY 4.0。
+代码采用 MIT（`LICENSE`）。论文预印本采用 **CC BY 4.0**。
 
 ---
 

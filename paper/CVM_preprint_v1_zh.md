@@ -303,6 +303,13 @@ CVM 是一个值得继续研究的方向，但本工作只完成了它的前端�
 
 ---
 
+# 声明
+
+- **资助**：本研究未获得特定资助。
+- **利益冲突**：作者声明无利益冲突。
+- **AI 使用**：生成式 AI 工具被大量用于代码实现、数据分析和论文起草；作者负责研究方向和物理实验，审查结果，并对全部内容的准确性与完整性负责。AI 工具不是作者，也不承担责任。
+- **许可证**：本预印本采用 CC BY 4.0。
+
 # 复现与代码组织
 
 - **论文图**：`python paper/make_figures.py`（matplotlib；读取 `data/multimodal_1218g/dual_1218g_world_track_final.npz` 与 `code/c3/results_c4_prediction.json`）。

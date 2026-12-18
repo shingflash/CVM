@@ -312,6 +312,13 @@ CVM is worth continuing, but this work has completed only its front end and part
 
 ---
 
+# Declarations
+
+- **Funding:** This research received no specific funding.
+- **Competing interests:** The author declares no competing interests.
+- **Use of AI tools:** Generative AI tools were used extensively for most of the code implementation, data analysis, and manuscript drafting. The author directed the project, performed the physical experiments, reviewed the results, and takes full responsibility for the accuracy and integrity of the content. AI tools are not authors and cannot take responsibility.
+- **License:** This preprint is released under CC BY 4.0.
+
 # Reproducibility and code organization
 
 - **Paper figures:** `python paper/make_figures.py` (matplotlib; reads `data/multimodal_1218g/dual_1218g_world_track_final.npz` and `code/c3/results_c4_prediction.json`).

@@ -1,5 +1,6 @@
 # CVM Preprint v1 — copy/paste metadata
-# Items marked TODO need the author's confirmation before submission.
+# All author declarations below are confirmed by the author; arXiv endorsement
+# status still depends on the author's account.
 
 version: "preprint-v1"
 date: "2026-12-18"
@@ -12,8 +13,7 @@ affiliation_zh: "赣东学院"
 email: "2571341282@qq.com"
 orcid: ""                       # optional
 
-# Recommended, but the author must choose/confirm:
-license: "CC BY 4.0 (recommended; TODO confirm)"
+license: "CC BY 4.0"
 arxiv:
   primary_category: "cs.LG"
   cross_list: ["cs.RO"]          # optional
@@ -34,11 +34,14 @@ data_availability: >-
   The public repository contains code, derived/numeric data, calibration outputs,
   result JSONs, and the reports. Raw camera/room video, audio, private group-chat
   blocks, and trained R1-CV weights are not in the public repository.
-conflicts_of_interest: "TODO confirm"
-funding: "TODO confirm"
+conflicts_of_interest: "The author declares no competing interests."
+funding: "This research received no specific funding."
 ai_use_statement: >-
-  TODO confirm/adapt: AI coding and writing assistants were used during development
-  and manuscript preparation; the author is responsible for all content and claims.
+  Generative AI tools were used extensively for most of the code implementation,
+  data analysis, and manuscript drafting. The author directed the project,
+  performed the physical experiments, reviewed the results, and takes full
+  responsibility for the accuracy and integrity of the content. AI tools are not
+  authors and cannot take responsibility.
 raw_private_corpus_status: >-
   Not released. The source log contains messages from 1,085 sender IDs and 1,114
   group IDs; raw group/private chat content is withheld pending consent and
