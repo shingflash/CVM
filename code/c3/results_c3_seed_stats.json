@@ -1,0 +1,263 @@
+{
+ "V->V": {
+  "G_seed_mean": 0.2000176344120648,
+  "G_seed_std": 0.06387676965331851,
+  "seeds_G": [
+   0.19002604334998796,
+   0.2683014049650557,
+   0.14172545492115074
+  ],
+  "seed_min": 0.14172545492115074,
+  "seed_max": 0.2683014049650557,
+  "seed_range": 0.12657595004390498,
+  "n_seed_positive": 3,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 0.25,
+  "G_mean_reported": 0.2000176344120648,
+  "G_ci95_reported": [
+   0.18003126840805364,
+   0.22668477216669586
+  ],
+  "G_shuf_mean": -0.09639898401899856,
+  "G_shuf_seeds": [
+   -0.05887924384704468,
+   0.003603632152983094,
+   -0.2339213403629341
+  ],
+  "n_test_windows": 1874,
+  "classification": "same_domain_baseline",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "V->M": {
+  "G_seed_mean": 0.004009417921285581,
+  "G_seed_std": 0.013580227736119149,
+  "seeds_G": [
+   0.019116734471077423,
+   -0.007184202628572667,
+   9.572192135198776e-05
+  ],
+  "seed_min": -0.007184202628572667,
+  "seed_max": 0.019116734471077423,
+  "seed_range": 0.02630093709965009,
+  "n_seed_positive": 2,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 1.0,
+  "G_mean_reported": 0.004009417921285581,
+  "G_ci95_reported": [
+   -0.008699498519758014,
+   0.016720652293912838
+  ],
+  "G_shuf_mean": 0.018764835035325295,
+  "G_shuf_seeds": [
+   0.031363498205634666,
+   -0.016669419659051332,
+   0.041600426559392556
+  ],
+  "n_test_windows": 258,
+  "classification": "unsupported",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "V->A": {
+  "G_seed_mean": 0.011806988486181816,
+  "G_seed_std": 0.005398501630396006,
+  "seeds_G": [
+   0.015097305108619175,
+   0.005576616739748519,
+   0.014747043610177757
+  ],
+  "seed_min": 0.005576616739748519,
+  "seed_max": 0.015097305108619175,
+  "seed_range": 0.009520688368870656,
+  "n_seed_positive": 3,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 0.25,
+  "G_mean_reported": 0.011806988486181816,
+  "G_ci95_reported": [
+   -0.014981860041039107,
+   0.03153387127181292
+  ],
+  "G_shuf_mean": -0.001069462928630675,
+  "G_shuf_seeds": [
+   -2.334198165865331e-07,
+   0.015211650139775656,
+   -0.018419805505851095
+  ],
+  "n_test_windows": 60,
+  "classification": "underpowered_small_target",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "M->V": {
+  "G_seed_mean": 0.13077456101455442,
+  "G_seed_std": 0.018362132877685657,
+  "seeds_G": [
+   0.12308974847830578,
+   0.1517305778318826,
+   0.1175033567334749
+  ],
+  "seed_min": 0.1175033567334749,
+  "seed_max": 0.1517305778318826,
+  "seed_range": 0.0342272210984077,
+  "n_seed_positive": 3,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 0.25,
+  "G_mean_reported": 0.13077456101455442,
+  "G_ci95_reported": [
+   0.11177953273554073,
+   0.15186754836222935
+  ],
+  "G_shuf_mean": -0.08507690869788931,
+  "G_shuf_seeds": [
+   -0.07318971502226379,
+   -0.05190234777126701,
+   -0.13013866330013713
+  ],
+  "n_test_windows": 1874,
+  "classification": "supported_cross_domain",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "M->M": {
+  "G_seed_mean": 0.11227767090250025,
+  "G_seed_std": 0.0372238776964471,
+  "seeds_G": [
+   0.14795418544918115,
+   0.11520011696768861,
+   0.073678710290631
+  ],
+  "seed_min": 0.073678710290631,
+  "seed_max": 0.14795418544918115,
+  "seed_range": 0.07427547515855015,
+  "n_seed_positive": 3,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 0.25,
+  "G_mean_reported": 0.11227767090250025,
+  "G_ci95_reported": [
+   0.09494318623207859,
+   0.13234669428573897
+  ],
+  "G_shuf_mean": 0.016745058913596605,
+  "G_shuf_seeds": [
+   0.024536682720658565,
+   0.01325677403737846,
+   0.012441719982752786
+  ],
+  "n_test_windows": 258,
+  "classification": "unsupported_or_source_underpowered",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "M->A": {
+  "G_seed_mean": 0.053156008379043294,
+  "G_seed_std": 0.036471211955165776,
+  "seeds_G": [
+   0.027318249771431824,
+   0.09487518237022552,
+   0.03727459299547253
+  ],
+  "seed_min": 0.027318249771431824,
+  "seed_max": 0.09487518237022552,
+  "seed_range": 0.0675569325987937,
+  "n_seed_positive": 3,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 0.25,
+  "G_mean_reported": 0.053156008379043294,
+  "G_ci95_reported": [
+   0.028382276025716018,
+   0.07932842622545425
+  ],
+  "G_shuf_mean": -0.036447057082132694,
+  "G_shuf_seeds": [
+   9.941078036312945e-07,
+   -0.041135903578157995,
+   -0.06820626177604372
+  ],
+  "n_test_windows": 60,
+  "classification": "underpowered_small_target",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "A->V": {
+  "G_seed_mean": 0.054723400913061826,
+  "G_seed_std": 0.04855213520481262,
+  "seeds_G": [
+   0.08250607649178487,
+   -0.001339041156505294,
+   0.0830031674039059
+  ],
+  "seed_min": -0.001339041156505294,
+  "seed_max": 0.0830031674039059,
+  "seed_range": 0.08434220856041119,
+  "n_seed_positive": 2,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 1.0,
+  "G_mean_reported": 0.054723400913061826,
+  "G_ci95_reported": [
+   0.035328768650007884,
+   0.06982477662788686
+  ],
+  "G_shuf_mean": -0.0035207729434068766,
+  "G_shuf_seeds": [
+   -0.005761120860645397,
+   -0.01139477564396274,
+   0.006593577674387507
+  ],
+  "n_test_windows": 1874,
+  "classification": "unsupported",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "A->M": {
+  "G_seed_mean": 0.0785567037035541,
+  "G_seed_std": 0.07621033600827462,
+  "seeds_G": [
+   0.09577216743339645,
+   -0.004788810914931441,
+   0.14468675459219726
+  ],
+  "seed_min": -0.004788810914931441,
+  "seed_max": 0.14468675459219726,
+  "seed_range": 0.1494755655071287,
+  "n_seed_positive": 2,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 1.0,
+  "G_mean_reported": 0.0785567037035541,
+  "G_ci95_reported": [
+   0.06368006704535609,
+   0.09878405561261423
+  ],
+  "G_shuf_mean": 0.013715773983468052,
+  "G_shuf_seeds": [
+   0.002105334101257572,
+   -0.018838373427355837,
+   0.05788036127650242
+  ],
+  "n_test_windows": 258,
+  "classification": "unsupported",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ },
+ "A->A": {
+  "G_seed_mean": -0.0012802260980406082,
+  "G_seed_std": 0.00993732391520571,
+  "seeds_G": [
+   0.007909412133279559,
+   7.58638327235106e-05,
+   -0.011825954260124893
+  ],
+  "seed_min": -0.011825954260124893,
+  "seed_max": 0.007909412133279559,
+  "seed_range": 0.019735366393404452,
+  "n_seed_positive": 2,
+  "n_seed": 3,
+  "sign_test_two_sided_p": 1.0,
+  "G_mean_reported": -0.0012802260980406082,
+  "G_ci95_reported": [
+   -0.017926971596458414,
+   0.01753046286978387
+  ],
+  "G_shuf_mean": -0.00048821821523677605,
+  "G_shuf_seeds": [
+   0.0025767603269102324,
+   0.007012366400187653,
+   -0.011053781372808213
+  ],
+  "n_test_windows": 60,
+  "classification": "unsupported_or_source_underpowered",
+  "note": "sign test with n=3 has minimal two-sided p=0.25; descriptive only, not evidence of significance"
+ }
+}

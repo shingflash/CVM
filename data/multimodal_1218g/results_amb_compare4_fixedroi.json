@@ -1,0 +1,130 @@
+[
+ {
+  "name": "mm_amb_off_1218",
+  "frames": 1796,
+  "fps": 30.0,
+  "brightness_mean": 21.26,
+  "bg_mean": 5.26,
+  "roi_P": {
+   "0": 5.97,
+   "1": 32.54,
+   "2": 44.48,
+   "3": 52.7,
+   "4": 60.95
+  },
+  "roi_contrast": 54.98,
+  "P_valid_frames": 1796,
+  "ALS_nonzero_frac": 0.006,
+  "ALS_max_lux": 0.35,
+  "IR_max": 1.0,
+  "gyro_p95": [
+   1050.0,
+   1635.0,
+   540.0
+  ],
+  "temp_range": [
+   16.7,
+   17.0
+  ],
+  "hum_range": [
+   53.37,
+   54.81
+  ]
+ },
+ {
+  "name": "mm_amb_on_1218",
+  "frames": 1796,
+  "fps": 30.0,
+  "brightness_mean": 31.3,
+  "bg_mean": 27.52,
+  "roi_P": {
+   "0": 7.72,
+   "1": 41.52,
+   "2": 55.53,
+   "3": 66.27,
+   "4": 68.05
+  },
+  "roi_contrast": 60.34,
+  "P_valid_frames": 902,
+  "ALS_nonzero_frac": 0.275,
+  "ALS_max_lux": 1.4,
+  "IR_max": 4.0,
+  "gyro_p95": [
+   885.0,
+   1097.0,
+   349.0
+  ],
+  "temp_range": [
+   17.18,
+   17.43
+  ],
+  "hum_range": [
+   51.77,
+   53.24
+  ]
+ },
+ {
+  "name": "mm_amb_near_1218",
+  "frames": 1795,
+  "fps": 30.0,
+  "brightness_mean": 37.43,
+  "bg_mean": 44.96,
+  "roi_P": {
+   "0": 10.08,
+   "1": 34.44,
+   "2": 46.22,
+   "3": 52.17,
+   "4": 62.62
+  },
+  "roi_contrast": 52.54,
+  "P_valid_frames": 901,
+  "ALS_nonzero_frac": 0.122,
+  "ALS_max_lux": 1.4,
+  "IR_max": 4.0,
+  "gyro_p95": [
+   1039.0,
+   1636.0,
+   586.0
+  ],
+  "temp_range": [
+   16.69,
+   16.81
+  ],
+  "hum_range": [
+   51.52,
+   53.59
+  ]
+ },
+ {
+  "name": "mm_amb_two_1218",
+  "frames": 1795,
+  "fps": 30.0,
+  "brightness_mean": 43.75,
+  "bg_mean": 64.26,
+  "roi_P": {
+   "0": 17.24,
+   "1": 31.13,
+   "2": 37.67,
+   "3": 43.67,
+   "4": 46.12
+  },
+  "roi_contrast": 28.88,
+  "P_valid_frames": 902,
+  "ALS_nonzero_frac": 0.504,
+  "ALS_max_lux": 1.75,
+  "IR_max": 5.0,
+  "gyro_p95": [
+   1103.0,
+   1686.0,
+   866.0
+  ],
+  "temp_range": [
+   16.77,
+   16.98
+  ],
+  "hum_range": [
+   52.75,
+   53.9
+  ]
+ }
+]

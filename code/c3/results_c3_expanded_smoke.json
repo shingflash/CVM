@@ -1,0 +1,24 @@
+{
+ "protocol": "expanded C3 settings for C4 (same G formula as C3)",
+ "settings_planned": [
+  [
+   8,
+   0.5,
+   0.15
+  ]
+ ],
+ "n_points": 1,
+ "points": [
+  {
+   "pair": "M->V",
+   "d": 8,
+   "src_frac": 0.5,
+   "probe_frac": 0.15,
+   "seed": 0,
+   "G": 0.0020169916255707854,
+   "mse_real": 0.03202193803736572,
+   "mse_scratch": 0.03208665655492958,
+   "n_test_windows": 1874
+  }
+ ]
+}

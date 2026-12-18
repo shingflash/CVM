@@ -1,0 +1,57 @@
+{
+  "screenshot_button_union_bbox": [
+    60,
+    433,
+    665,
+    564
+  ],
+  "screenshot_button_union_center": [
+    362.5,
+    498.5
+  ],
+  "camera_button_bbox": [
+    60,
+    84,
+    199,
+    205
+  ],
+  "camera_button_center": [
+    72.5,
+    202.5
+  ],
+  "scale_px_per_screen_px": 0.045,
+  "scale_from_width": 0.04132231404958678,
+  "scale_from_height": 0.05343511450381679,
+  "image_angle_deg": 185.27865070678655,
+  "T": [
+    86.67953936782797,
+    226.3381076391608
+  ],
+  "screen_center_img": [
+    67.45057067289811,
+    170.33152978504256
+  ],
+  "screen_corners_img": [
+    [
+      86.67953936782797,
+      226.3381076391608
+    ],
+    [
+      38.285649646287006,
+      221.86692908990423
+    ],
+    [
+      48.221601977968234,
+      114.32495193092433
+    ],
+    [
+      96.61549169950919,
+      118.79613048018088
+    ]
+  ],
+  "phone_screen_px": [
+    1080,
+    2400
+  ],
+  "note": "button bar union matched; screenshot flipped 180 in camera (phone top toward image bottom); scale 0.045 (width/height scale estimates 0.041-0.053)"
+}

@@ -1,0 +1,49 @@
+{
+ "config": {
+  "W": 30,
+  "H": 15,
+  "roi_pixels": 16914,
+  "mu": 52.802669525146484,
+  "sd": 22.936931610107422,
+  "formula": "future = last observed frame repeated H times",
+  "r2_standard": "1 - MSE/Var(Y_test)"
+ },
+ "results": {
+  "orig": {
+   "n_windows": 2732,
+   "persistence_r2": -0.6276116371154785,
+   "mse": 1.6069921255111694,
+   "target_var": 0.9873314499855042
+  },
+  "orig2": {
+   "n_windows": 2899,
+   "persistence_r2": -0.29135072231292725,
+   "mse": 1.711373209953308,
+   "target_var": 1.3252581357955933
+  },
+  "dist": {
+   "n_windows": 2895,
+   "persistence_r2": -0.5452136993408203,
+   "mse": 1.649010181427002,
+   "target_var": 1.067172884941101
+  },
+  "close": {
+   "n_windows": 2896,
+   "persistence_r2": -0.507048487663269,
+   "mse": 26.73594856262207,
+   "target_var": 17.740602493286133
+  },
+  "far": {
+   "n_windows": 2830,
+   "persistence_r2": -0.5334634780883789,
+   "mse": 0.031349875032901764,
+   "target_var": 0.020443836227059364
+  },
+  "val": {
+   "n_windows": 547,
+   "persistence_r2": -0.7399228811264038,
+   "mse": 1.6559271812438965,
+   "target_var": 0.9517244696617126
+  }
+ }
+}

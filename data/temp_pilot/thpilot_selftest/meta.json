@@ -1,0 +1,42 @@
+{
+ "tag": "thpilot_selftest",
+ "kind": "temp_humidity_pilot",
+ "firmware": "v6 LED-off sensors-only",
+ "port": "COM4",
+ "baud": 115200,
+ "protocol": [
+  {
+   "id": "prep",
+   "kind": "prep",
+   "label": "准备（20s 后开始）",
+   "secs": 0.6,
+   "hint": "流程：基线30s → 3轮〔干手15/恢复20，手罩15/恢复25，吹气6/恢复45（去水龙头准备湿手），湿手15/恢复40〕\n高音短响×2=开始动作；低音长响×1=动作结束。手别碰板子、别滴水。"
+  },
+  {
+   "id": "baseline",
+   "kind": "rest",
+   "label": "基线（不动）",
+   "secs": 0.6,
+   "hint": "手离开板子，保持不动"
+  },
+  {
+   "id": "dry_1",
+   "kind": "action",
+   "label": "第 1 次：干手靠近",
+   "secs": 0.6,
+   "hint": "手掌悬在 AHT20 上方 5–10 cm，别碰板子"
+  },
+  {
+   "id": "rec_dry_1",
+   "kind": "rest",
+   "label": "撤走手，恢复",
+   "secs": 0.6,
+   "hint": "手远离板子"
+  }
+ ],
+ "total_planned_secs": 2.4,
+ "start_host_time": 1797596914.9614716,
+ "end_host_time": 1797596917.6280525,
+ "csv": "C:\\Users\\25713\\Documents\\deepseek-harness\\default-workspace\\spark_phys\\data\\thpilot_selftest\\sensors.csv",
+ "events": "C:\\Users\\25713\\Documents\\deepseek-harness\\default-workspace\\spark_phys\\data\\thpilot_selftest\\events.json"
+}

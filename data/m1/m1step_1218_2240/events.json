@@ -1,0 +1,32 @@
+[
+ {
+  "step": 0,
+  "target": 90.0,
+  "start_host_time": 1797602325.1735542,
+  "end_host_time": 1797602333.1744478
+ },
+ {
+  "step": 1,
+  "target": 105.0,
+  "start_host_time": 1797602333.1744478,
+  "end_host_time": 1797602341.2062569
+ },
+ {
+  "step": 2,
+  "target": 120.0,
+  "start_host_time": 1797602341.2062569,
+  "end_host_time": 1797602349.2371075
+ },
+ {
+  "step": 3,
+  "target": 105.0,
+  "start_host_time": 1797602349.2371075,
+  "end_host_time": 1797602357.237582
+ },
+ {
+  "step": 4,
+  "target": 90.0,
+  "start_host_time": 1797602357.237582,
+  "end_host_time": 1797602365.2419086
+ }
+]

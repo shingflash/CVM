@@ -1,0 +1,71 @@
+{
+ "runs": [
+  {
+   "nb": 64,
+   "bits_per_frame": 128,
+   "d": 128,
+   "epochs": 150,
+   "val_snr": 30.72,
+   "text_wave_snr": 30.49,
+   "ber": 0.0,
+   "exact": true,
+   "text_frames": 66
+  },
+  {
+   "nb": 64,
+   "bits_per_frame": 128,
+   "d": 192,
+   "epochs": 150,
+   "val_snr": 32.02,
+   "text_wave_snr": 31.48,
+   "ber": 0.0,
+   "exact": true,
+   "text_frames": 66
+  },
+  {
+   "nb": 64,
+   "bits_per_frame": 128,
+   "d": 256,
+   "epochs": 100,
+   "val_snr": 29.38,
+   "text_wave_snr": 29.35,
+   "ber": 0.0,
+   "exact": true,
+   "text_frames": 66
+  },
+  {
+   "nb": 32,
+   "bits_per_frame": 64,
+   "d": 64,
+   "epochs": 120,
+   "val_snr": 33.06,
+   "text_wave_snr": 32.78,
+   "ber": 0.0,
+   "exact": true,
+   "text_frames": 132
+  },
+  {
+   "nb": 16,
+   "bits_per_frame": 32,
+   "d": 32,
+   "epochs": 120,
+   "val_snr": 35.3,
+   "text_wave_snr": 35.5,
+   "ber": 0.0,
+   "exact": true,
+   "text_frames": 263
+  },
+  {
+   "nb": 8,
+   "bits_per_frame": 16,
+   "d": 16,
+   "epochs": 100,
+   "val_snr": 40.64,
+   "text_wave_snr": 40.05,
+   "ber": 0.0,
+   "exact": true,
+   "text_frames": 525
+  }
+ ],
+ "elapsed_s": 149.2
+}

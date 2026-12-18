@@ -1,0 +1,11 @@
+# Core Python dependencies used by the released scripts.
+# Versions below are the ones used in the original experiments; later
+# compatible versions should also work unless a script pins an API.
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.8
+matplotlib>=3.7
+pyserial>=3.5
+torch>=2.0
+transformers>=4.40
+huggingface-hub>=0.23

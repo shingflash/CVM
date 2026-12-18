@@ -1,0 +1,15 @@
+{
+  "tag": "anchor1218g2",
+  "secs": 4.0,
+  "delay": 3.0,
+  "pc_frames": 121,
+  "phone_frames": 219,
+  "pc_fps": 30.067915549758677,
+  "pc_t0": 1797591941.6053216,
+  "pc_t1": 1797591945.6295447,
+  "phone_t0": 1797591927.076315,
+  "phone_t1": 1797591946.046222,
+  "pc_cam_index": 0,
+  "mode": "anchor_auto_exposure",
+  "adb_target": "9CR9K23518005966"
+}

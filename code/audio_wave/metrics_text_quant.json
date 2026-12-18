@@ -1,0 +1,42 @@
+{
+ "val_snr": 30.57,
+ "runs": [
+  {
+   "kind": "cont_quant",
+   "d": 128,
+   "b": 1,
+   "token_bits": 128,
+   "text_wave_snr": -7.83,
+   "ber": 0.11261,
+   "exact": false
+  },
+  {
+   "kind": "cont_quant",
+   "d": 128,
+   "b": 2,
+   "token_bits": 256,
+   "text_wave_snr": 3.59,
+   "ber": 0.05934,
+   "exact": false
+  },
+  {
+   "kind": "cont_quant",
+   "d": 128,
+   "b": 4,
+   "token_bits": 512,
+   "text_wave_snr": 17.37,
+   "ber": 0.0,
+   "exact": true
+  },
+  {
+   "kind": "cont_quant",
+   "d": 128,
+   "b": 8,
+   "token_bits": 1024,
+   "text_wave_snr": 28.85,
+   "ber": 0.0,
+   "exact": true
+  }
+ ],
+ "elapsed_s": 32.8
+}

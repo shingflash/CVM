@@ -1,0 +1,20 @@
+[
+ {
+  "type": "target_start",
+  "target": 110.0,
+  "start_host_time": 1797603028.4638188,
+  "end_host_time": 1797603030.465568
+ },
+ {
+  "type": "cover",
+  "start_host_time": 1797603030.728674,
+  "end_host_time": 1797603031.775904,
+  "duration_s": 1.0472300052642822,
+  "target": 110.0
+ },
+ {
+  "type": "target_end",
+  "target": 110.0,
+  "end_host_time": 1797603034.0640967
+ }
+]

@@ -1,0 +1,182 @@
+{
+ "scheme": {
+  "frame_samples": 1024,
+  "sr": 48000,
+  "frame_ms": 21.333333333333332,
+  "subcarriers": 64,
+  "bits_per_frame": 128,
+  "bytes_per_frame": 16,
+  "bitrate_bps": 6000.0
+ },
+ "text_bytes": 1049,
+ "text_bits": 8392,
+ "text_frames": 66,
+ "identity_ok": true,
+ "runs": [
+  {
+   "kind": "disc",
+   "d": 16,
+   "M": 1,
+   "bits": 7,
+   "val_snr": -0.04,
+   "text_wave_snr": -0.06,
+   "ber": 0.44924,
+   "exact": false,
+   "text_exact_hamming": 3770,
+   "decoded_text": "2&4����\u001fX���:\u001c�ˉ�H�/��m�l�d\u001f�\u0016�F\u001b�g�\u0016�3��\u0004?O\u00172U����mh�\u001c���WP�ˮ\u0019��J?ۭ\u0012\nUz6\b\u0014l�+vο�\u001c\u001e�;��7�u\u0014d����V�-���T \u001e�\n\u001c �E\u0017h��(���"
+  },
+  {
+   "kind": "disc",
+   "d": 16,
+   "M": 2,
+   "bits": 14,
+   "val_snr": -0.34,
+   "text_wave_snr": -0.3,
+   "ber": 0.45043,
+   "exact": false,
+   "text_exact_hamming": 3780,
+   "decoded_text": "� �\u0016�����N�\u0012�\u0011M�c��-\u000eH��\f��\u0003JX�\u0014�A�,�C\u0001�\u0010i\u0004\u000e㟷�ʆ��}�6\u001cL�4/-\u001f��F��aK�1:|�.�*'������@����5�\\�TC���\u0003��Ե��iݷ\u0013y΄���Q��&��-\u0011n"
+  },
+  {
+   "kind": "disc",
+   "d": 16,
+   "M": 4,
+   "bits": 28,
+   "val_snr": -0.4,
+   "text_wave_snr": -0.46,
+   "ber": 0.43649,
+   "exact": false,
+   "text_exact_hamming": 3663,
+   "decoded_text": ";\"�\u0001�B��\r�͖��a�6��\u001e���Ƚ֤��(b�\u0016.�P���\r�-�X�|�G���)\u0012x̅�O\u0004��y�5v2���P�\u0004?�$��jڥ\u000b���\u0005\u0007��*uՂ�i\u001f}j�!?P�\u0010\r�\u001d���WfT��\u0019bZ\u0017�^��Baر\u001d"
+  },
+  {
+   "kind": "disc",
+   "d": 16,
+   "M": 8,
+   "bits": 56,
+   "val_snr": -0.85,
+   "text_wave_snr": -0.79,
+   "ber": 0.4403,
+   "exact": false,
+   "text_exact_hamming": 3695,
+   "decoded_text": "c�Q�\u0013�v[�\u0014�)\n�i�\u000f��\u0004E����ժ\u000b��}\u0006�f~\u000f\u0004����gưz�\r\nRW��<�O���*F\u0011m��\u001b\u001b�\u0004��{\b��;G7kx��b7�\n����a\u00188w��|ƬR'�P�S<</P�4\u000b\u0017���!\u0000a�h=�"
+  },
+  {
+   "kind": "cont",
+   "d": 8,
+   "M": 0,
+   "bits": null,
+   "val_snr": -1.18,
+   "text_wave_snr": -1.11,
+   "ber": 0.44435,
+   "exact": false,
+   "text_exact_hamming": 3729,
+   "decoded_text": "�x�V?B�zd����\"�w\u0015\u000e-6�NB���4�\tm6\u0004&\u0002���\u0004&��״��e�˞0IH\u001d���bj�l:��\u0013)D�\u001a`��D6�6\t~̲v�\u001a5�\u0015`⯵�K�a5��u�\u0012\u001fһ;!����#|7��`����6\u0017�=\nc��",
+   "quant": {
+    "2": {
+     "bits": 16,
+     "ber": 0.45853,
+     "exact": false
+    },
+    "4": {
+     "bits": 32,
+     "ber": 0.44673,
+     "exact": false
+    },
+    "8": {
+     "bits": 64,
+     "ber": 0.44423,
+     "exact": false
+    }
+   }
+  },
+  {
+   "kind": "cont",
+   "d": 16,
+   "M": 0,
+   "bits": null,
+   "val_snr": -1.67,
+   "text_wave_snr": -1.67,
+   "ber": 0.44399,
+   "exact": false,
+   "text_exact_hamming": 3726,
+   "decoded_text": "0�ǀ�~�?�9\u001aT�0X���^���C����\u001eW�z\u0004ߖk��\u001d�\u0016\u0002�2��oS��)\u0017�\u0007�}\u0018�k�ěޕ�t�4������\u000b)I�\u0019ӓ,R������48�\u001e�\u0001�\u0003�晖D�&^>�\u001f�2@�2�w�싼\u001d�l\t\u0005\u001a�5�ɟ",
+   "quant": {
+    "2": {
+     "bits": 32,
+     "ber": 0.44245,
+     "exact": false
+    },
+    "4": {
+     "bits": 64,
+     "ber": 0.43994,
+     "exact": false
+    },
+    "8": {
+     "bits": 128,
+     "ber": 0.44399,
+     "exact": false
+    }
+   }
+  },
+  {
+   "kind": "cont",
+   "d": 32,
+   "M": 0,
+   "bits": null,
+   "val_snr": -0.2,
+   "text_wave_snr": -0.17,
+   "ber": 0.29254,
+   "exact": false,
+   "text_exact_hamming": 2455,
+   "decoded_text": "h���đ^a8;�\u0000\f+�?շ��[�5��!�\u000e=�\u001b�롴�g����&4�\u0014.̝�8�����͚&}���,��(�瘉�0#�##��$Ƹ��-��,�D�G���a�M\u00194F~\u001a�-�\u0004��7�O�Dʣ��)�5�Ɏ\fԓ�g.d�D",
+   "quant": {
+    "2": {
+     "bits": 64,
+     "ber": 0.40288,
+     "exact": false
+    },
+    "4": {
+     "bits": 128,
+     "ber": 0.30672,
+     "exact": false
+    },
+    "8": {
+     "bits": 256,
+     "ber": 0.29147,
+     "exact": false
+    }
+   }
+  },
+  {
+   "kind": "cont",
+   "d": 64,
+   "M": 0,
+   "bits": null,
+   "val_snr": 2.77,
+   "text_wave_snr": 2.45,
+   "ber": 0.13465,
+   "exact": false,
+   "text_exact_hamming": 1130,
+   "decoded_text": "ȿ�艂是l��e��W1�c��4�\u000bi��o����-��#�\u0002�\u0016W�=�}��f؍�;��7w������+�g�\u0016���，���e=2d�M���\u000f��e�:m�\u000eԯ���/��\u0002ƘJ�\u0014�字ퟘ����q��<�i\u0017��\u0004稦�O��",
+   "quant": {
+    "2": {
+     "bits": 128,
+     "ber": 0.28491,
+     "exact": false
+    },
+    "4": {
+     "bits": 256,
+     "ber": 0.148,
+     "exact": false
+    },
+    "8": {
+     "bits": 512,
+     "ber": 0.13453,
+     "exact": false
+    }
+   }
+  }
+ ],
+ "elapsed_s": 183.0
+}

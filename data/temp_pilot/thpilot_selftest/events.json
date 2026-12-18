@@ -1,0 +1,70 @@
+[
+ {
+  "index": 0,
+  "id": "prep",
+  "kind": "prep",
+  "label": "准备（20s 后开始）",
+  "hint": "流程：基线30s → 3轮〔干手15/恢复20，手罩15/恢复25，吹气6/恢复45（去水龙头准备湿手），湿手15/恢复40〕\n高音短响×2=开始动作；低音长响×1=动作结束。手别碰板子、别滴水。",
+  "planned_secs": 0.6,
+  "start_host_time": 1797596914.9614716,
+  "start_board_ms": 512569,
+  "start_line_kind": "L",
+  "start_line_host_time": 1797596914.9604628,
+  "end_host_time": 1797596915.6298268,
+  "end_board_ms": 513233,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 1,
+  "id": "baseline",
+  "kind": "rest",
+  "label": "基线（不动）",
+  "hint": "手离开板子，保持不动",
+  "planned_secs": 0.6,
+  "start_host_time": 1797596915.637937,
+  "start_board_ms": 513243,
+  "start_line_kind": "I",
+  "start_line_host_time": 1797596915.637937,
+  "end_host_time": 1797596916.2839613,
+  "end_board_ms": 513883,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 2,
+  "id": "dry_1",
+  "kind": "action",
+  "label": "第 1 次：干手靠近",
+  "hint": "手掌悬在 AHT20 上方 5–10 cm，别碰板子",
+  "planned_secs": 0.6,
+  "start_host_time": 1797596916.296904,
+  "start_board_ms": 513893,
+  "start_line_kind": "I",
+  "start_line_host_time": 1797596916.2869246,
+  "end_host_time": 1797596916.9569273,
+  "end_board_ms": 514563,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 3,
+  "id": "rec_dry_1",
+  "kind": "rest",
+  "label": "撤走手，恢复",
+  "hint": "手远离板子",
+  "planned_secs": 0.6,
+  "start_host_time": 1797596916.9715,
+  "start_board_ms": 514569,
+  "start_line_kind": "R",
+  "start_line_host_time": 1797596916.9690409,
+  "end_host_time": 1797596917.6280525,
+  "end_board_ms": 515233,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 4,
+  "id": "end",
+  "kind": "end",
+  "label": "采集结束",
+  "start_host_time": 1797596917.6280525,
+  "start_board_ms": 515233
+ }
+]

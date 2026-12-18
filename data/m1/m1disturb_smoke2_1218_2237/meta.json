@@ -1,0 +1,46 @@
+{
+ "tag": "m1disturb_smoke2_1218_2237",
+ "mode": "disturbance",
+ "port": "COM4",
+ "baud": 115200,
+ "camera_index": 0,
+ "width": 640,
+ "height": 480,
+ "exposure_set": -11.0,
+ "gain_set": 0.0,
+ "roi_xyxy": [
+  168,
+  330,
+  400,
+  480
+ ],
+ "calibration_mode": "external",
+ "calibration": "m1cal_1218_2140",
+ "targets": [
+  [
+   110.0,
+   1.0
+  ]
+ ],
+ "step_sec": 8.0,
+ "controller": {
+  "type": "feedforward + PI/PID",
+  "kp": 0.04,
+  "ki": 0.1,
+  "kd": 0.0,
+  "alpha": 0.5,
+  "apply_period": 0.1,
+  "deadband": 2,
+  "median": 5
+ },
+ "rows": 174,
+ "fps_est": 28.670739894463264,
+ "p_echoes": 176,
+ "wdog": 0,
+ "disturbance": {
+  "target": 110.0,
+  "pre_s": 1.0,
+  "cover_s": 1.0,
+  "post_s": 1.0
+ }
+}

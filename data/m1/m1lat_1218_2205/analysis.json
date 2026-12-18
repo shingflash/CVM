@@ -1,0 +1,95 @@
+{
+ "steps": {
+  "response_latency_ms_median": 33.00642967224121,
+  "rising_ms_median": 32.98640251159668,
+  "falling_ms_median": 33.02645683288574,
+  "echo_latency_ms_median": 20.05791664123535,
+  "echo_latency_ms_min": 11.69896125793457,
+  "echo_latency_ms_max": 41.64004325866699,
+  "n": 10
+ },
+ "on_mean": 148.020144499179,
+ "off_mean": 12.125827534893268,
+ "responses": [
+  {
+   "direction": "rising",
+   "level": 64,
+   "send_host_time": 1797602652.0724745,
+   "echo_latency_ms": 19.18649673461914,
+   "response_latency_ms": 34.9576473236084,
+   "first_response_y": 180.43094827586208
+  },
+  {
+   "direction": "falling",
+   "level": 0,
+   "send_host_time": 1797602653.019972,
+   "echo_latency_ms": 18.576860427856445,
+   "response_latency_ms": 62.21461296081543,
+   "first_response_y": 4.968591954022989
+  },
+  {
+   "direction": "rising",
+   "level": 64,
+   "send_host_time": 1797602653.945083,
+   "echo_latency_ms": 22.880077362060547,
+   "response_latency_ms": 32.38964080810547,
+   "first_response_y": 179.1923275862069
+  },
+  {
+   "direction": "falling",
+   "level": 0,
+   "send_host_time": 1797602654.8738298,
+   "echo_latency_ms": 41.64004325866699,
+   "response_latency_ms": 33.02645683288574,
+   "first_response_y": 5.027327586206897
+  },
+  {
+   "direction": "rising",
+   "level": 64,
+   "send_host_time": 1797602655.8175485,
+   "echo_latency_ms": 29.105424880981445,
+   "response_latency_ms": 33.33735466003418,
+   "first_response_y": 161.81600574712644
+  },
+  {
+   "direction": "falling",
+   "level": 0,
+   "send_host_time": 1797602656.7467642,
+   "echo_latency_ms": 39.816856384277344,
+   "response_latency_ms": 32.80901908874512,
+   "first_response_y": 4.967385057471264
+  },
+  {
+   "direction": "rising",
+   "level": 64,
+   "send_host_time": 1797602657.6758587,
+   "echo_latency_ms": 14.677286148071289,
+   "response_latency_ms": 29.71935272216797,
+   "first_response_y": 178.18772988505748
+  },
+  {
+   "direction": "falling",
+   "level": 0,
+   "send_host_time": 1797602658.6195617,
+   "echo_latency_ms": 20.929336547851562,
+   "response_latency_ms": 63.69137763977051,
+   "first_response_y": 5.535373563218391
+  },
+  {
+   "direction": "rising",
+   "level": 64,
+   "send_host_time": 1797602659.545681,
+   "echo_latency_ms": 11.69896125793457,
+   "response_latency_ms": 32.98640251159668,
+   "first_response_y": 186.45362068965517
+  },
+  {
+   "direction": "falling",
+   "level": 0,
+   "send_host_time": 1797602660.474868,
+   "echo_latency_ms": 16.613006591796875,
+   "response_latency_ms": 30.835628509521484,
+   "first_response_y": 5.5102586206896556
+  }
+ ]
+}

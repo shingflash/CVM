@@ -1,0 +1,81 @@
+{
+ "tag": "m1step_uvc9_80_100_1218_2340",
+ "mode": "step_tracking",
+ "port": "COM4",
+ "baud": 115200,
+ "camera_index": 0,
+ "width": 640,
+ "height": 480,
+ "exposure_set": -9.0,
+ "gain_set": 0.0,
+ "uvc": {
+  "device": "USB2.0 HD UVC WebCam",
+  "exposure": -9,
+  "gain": 0,
+  "white_balance": 4600,
+  "supported_camera": [
+   "exposure",
+   "digital_zoom"
+  ],
+  "supported_video": [
+   "brightness",
+   "contrast",
+   "hue",
+   "saturation",
+   "sharpness",
+   "gamma",
+   "white_balance",
+   "video_backlight_compensation",
+   "gain",
+   "power_line_frequency"
+  ],
+  "focus_supported": false,
+  "focus_note": "camera exposes no focus control; cannot disable firmware AF from software"
+ },
+ "roi_xyxy": [
+  168,
+  330,
+  400,
+  480
+ ],
+ "calibration_mode": "external",
+ "calibration": "m1fine_uvc9_1218_2305",
+ "targets": [
+  [
+   80.0,
+   8.0
+  ],
+  [
+   100.0,
+   8.0
+  ],
+  [
+   80.0,
+   8.0
+  ],
+  [
+   100.0,
+   8.0
+  ],
+  [
+   80.0,
+   8.0
+  ]
+ ],
+ "step_sec": 8.0,
+ "ff_max_pwm": 16,
+ "controller": {
+  "type": "feedforward + PI/PID",
+  "kp": 0.04,
+  "ki": 0.0,
+  "kd": 0.0,
+  "alpha": 0.5,
+  "apply_period": 0.1,
+  "deadband": 1,
+  "median": 5
+ },
+ "rows": 1283,
+ "fps_est": 30.08544082168591,
+ "p_echoes": 1285,
+ "wdog": 0
+}

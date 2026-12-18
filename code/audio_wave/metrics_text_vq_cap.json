@@ -1,0 +1,15 @@
+{
+ "run": {
+  "kind": "vq",
+  "K": 256,
+  "M": 17,
+  "bits": 136,
+  "d": 128,
+  "epochs": 120,
+  "val_snr": 3.64,
+  "text_wave_snr": 3.68,
+  "ber": 0.12059,
+  "exact": false
+ },
+ "elapsed_s": 76.8
+}

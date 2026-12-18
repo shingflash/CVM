@@ -1,0 +1,23 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Keep released small data, exclude accidental large/raw assets
+*.raw
+*.wav
+*.mp4
+*.mov
+*.mkv
+*.avi
+frames.npy
+sample_*.png
+*.pt
+*.pth
+*.ckpt
+*.pkl
+data/__pycache__/

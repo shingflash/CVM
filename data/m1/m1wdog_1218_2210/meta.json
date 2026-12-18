@@ -1,0 +1,22 @@
+{
+ "tag": "m1wdog_1218_2210",
+ "mode": "watchdog",
+ "port": "COM4",
+ "baud": 115200,
+ "exposure_set": -11.0,
+ "gain_set": 0.0,
+ "roi_xyxy": [
+  168,
+  330,
+  400,
+  480
+ ],
+ "level_on": 64,
+ "on_hold_s": 1.2,
+ "silence_s": 1.8,
+ "stop_send_host_time": 1797602684.8581824,
+ "resume_host_time": 1797602686.6697993,
+ "rows": 140,
+ "p_echoes": 87,
+ "wdog": 1
+}

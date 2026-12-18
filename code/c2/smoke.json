@@ -1,0 +1,125 @@
+{
+ "config": {
+  "W": 30,
+  "H": 15,
+  "N_ACT": 5,
+  "in_dim": 270,
+  "device": "cuda",
+  "rounds": [
+   [
+    "old_orig",
+    "selfex_cam_1930",
+    "orig"
+   ],
+   [
+    "old_r2_orig",
+    "selfex_cam_r2_orig",
+    "orig"
+   ],
+   [
+    "old_dist",
+    "selfex_cam_r3_dist",
+    "dist"
+   ],
+   [
+    "old_close",
+    "selfex_cam_r4_close",
+    "close"
+   ],
+   [
+    "old_far",
+    "selfex_cam_r5_far",
+    "far"
+   ],
+   [
+    "new_orig",
+    "selfex_cam_1218_orig",
+    "orig"
+   ],
+   [
+    "new_r2_orig",
+    "selfex_cam_1218_r2_orig",
+    "orig"
+   ],
+   [
+    "new_r3_orig",
+    "selfex_cam_1218_r3_orig",
+    "orig"
+   ],
+   [
+    "new_r4_orig",
+    "selfex_cam_1218_r4_orig",
+    "orig"
+   ],
+   [
+    "new_r5_orig",
+    "selfex_cam_1218_r5_orig",
+    "orig"
+   ]
+  ],
+  "configs": {
+   "ridge_window": {
+    "kind": "ridge",
+    "bits": 8640,
+    "tokens": 0,
+    "note": "270 dims x float32 upper bound"
+   },
+   "cont_float": {
+    "kind": "float",
+    "bits": 256,
+    "tokens": 1,
+    "note": "d=8 float32 upper bound 256 bit/token"
+   }
+  },
+  "actions": [
+   "future"
+  ],
+  "seeds": [
+   0
+  ],
+  "folds": [
+   0
+  ],
+  "max_epochs": 15,
+  "patience": 4,
+  "note": "round_z per round; LOO; old_dist is dist cross-distance fold"
+ },
+ "runs": [
+  {
+   "group": "ridge_window",
+   "kind": "ridge",
+   "bits": 8640,
+   "tokens": 0,
+   "action": "future",
+   "seed": null,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8814711570739746,
+   "mse": 0.11702726781368256,
+   "params": 4065,
+   "best_epoch": null,
+   "val_mse": null,
+   "alpha": 100.0,
+   "elapsed_s": 0.2457411289215088
+  },
+  {
+   "group": "cont_float",
+   "kind": "float",
+   "bits": 256,
+   "tokens": 1,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8602768778800964,
+   "mse": 0.1379530429840088,
+   "params": 77591,
+   "best_epoch": 6,
+   "val_mse": 0.22026488184928894,
+   "code_usage_nonzero": null,
+   "elapsed_s": 3.440977096557617
+  }
+ ]
+}

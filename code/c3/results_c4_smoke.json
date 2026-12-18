@@ -1,0 +1,377 @@
+{
+ "protocol": "paper/C4_PREREG.md (frozen before C3); expanded C3 settings",
+ "operationalization": {
+  "d_supported": [
+   4,
+   8
+  ],
+  "d_infeasible": [
+   16
+  ],
+  "d16_note": "V/A raw feature dim=8, M=10; PCA cannot create independent 16-d token; d=16 omitted, not fabricated",
+  "probe_frac_definition": "fraction of total target tokens for probe-train; probe_val=0.10, test=0.15 fixed; pretrain_frac=0.75-probe_frac (probe=.15 reproduces C3 60/15/10/15)",
+  "src_frac_definition": "fraction of source canonical 60% pretrain token segment",
+  "tokenizers": "frozen canonical per-domain first-60% PCA dmax=8 tokens from C3"
+ },
+ "settings_planned": [
+  [
+   8,
+   0.5,
+   0.15
+  ]
+ ],
+ "pairs": [
+  "M->V"
+ ],
+ "seeds": [
+  0
+ ],
+ "n_points": 1,
+ "points": [
+  {
+   "pair": "M->V",
+   "source": "M",
+   "target": "V",
+   "d": 8,
+   "src_frac": 0.5,
+   "probe_frac": 0.15,
+   "seed": 0,
+   "epochs": 1,
+   "src_ep": 1,
+   "mse_real": 0.03202193803736572,
+   "mse_scratch": 0.03208665655492958,
+   "G": 0.0020169916255707854,
+   "alpha": 0.01,
+   "n_test_windows": 1874,
+   "n_probe_train_windows": 1871,
+   "n_source_windows": 546,
+   "n_target_pretrain_tokens": 7606,
+   "n_source_pretrain_tokens": 576,
+   "target_data_volume": 12678,
+   "source_data_volume": 576,
+   "metrics": {
+    "CKA_lin": 0.06436702583940211,
+    "CKA_top8": 0.057691440124208605,
+    "CKA_raw": 0.18053539737502133,
+    "ER_S": 9.780468745196519,
+    "ER_T": 13.844556171562452,
+    "SR_S": 2.068970363886965,
+    "SR_T": 3.0220722251221446,
+    "slope_S": -0.7037610104193742,
+    "slope_T": -0.7007109586149287,
+    "abs_dslope": 0.0030500518044455083,
+    "MI_keep_S": 1.3443887498476288,
+    "MI_keep_T": 1.2561004095156747,
+    "cos_mean_tokens": -0.3830852097457689,
+    "MI_KSG": 3.062765897088493
+   }
+  }
+ ],
+ "stats": {
+  "CKA_lin": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "CKA_top8": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "CKA_raw": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  },
+  "ER_S": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "ER_T": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  },
+  "SR_S": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "SR_T": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  },
+  "slope_S": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "slope_T": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  },
+  "abs_dslope": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "MI_KSG": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "MI_keep_S": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": false,
+   "bh_q": 1.0
+  },
+  "MI_keep_T": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  },
+  "cos_mean_tokens": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  },
+  "target_data_volume": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  },
+  "source_data_volume": {
+   "spearman": 0.0,
+   "pearson": 0.0,
+   "boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "perm_p": 1.0,
+   "is_trivial_baseline": true,
+   "bh_q": 1.0
+  }
+ },
+ "leave_one_pair_out": {
+  "CKA_lin": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "CKA_top8": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "CKA_raw": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "ER_S": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "ER_T": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "SR_S": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "SR_T": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "slope_S": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "slope_T": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "abs_dslope": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "MI_KSG": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "MI_keep_S": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "MI_keep_T": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "cos_mean_tokens": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "target_data_volume": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  },
+  "source_data_volume": {
+   "loo_sign_hit": "0/0",
+   "loo_rho_min": null,
+   "loo_rho_max": null,
+   "top_third_G_positive_rate": 1.0
+  }
+ },
+ "trivial_baselines": [
+  "target_data_volume",
+  "source_data_volume",
+  "CKA_raw",
+  "cos_mean_tokens",
+  "ER_T",
+  "SR_T",
+  "slope_T",
+  "MI_keep_T"
+ ],
+ "sanity_checks": {
+  "CKA_lin": {
+   "spearman_with_G_random_features": 0.0
+  },
+  "ER_S": {
+   "spearman_with_G_random_features": 0.0
+  },
+  "slope_T": {
+   "spearman_with_G_random_features": 0.0
+  },
+  "MI_KSG": {
+   "spearman_with_G_random_features": 0.0
+  },
+  "same_domain_mean_G": NaN,
+  "cross_domain_mean_G": 0.0020169916255707854,
+  "n_points": 1,
+  "n_pairs": 1,
+  "n_settings": 1,
+  "n_setting_seed": 1,
+  "note": "d=16 infeasible under frozen C3 raw dims (8/8/10); reported as limitation"
+ }
+}

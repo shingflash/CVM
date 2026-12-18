@@ -1,0 +1,158 @@
+{
+ "video": "VID_20261217_190341.mp4",
+ "csv": "spark_label2_1900.csv",
+ "offset_s": 121.876,
+ "formula": "video_t = board_ms/1000 - offset_s",
+ "k": [
+  [
+   124150,
+   0
+  ],
+  [
+   132150,
+   1
+  ],
+  [
+   140150,
+   2
+  ],
+  [
+   148150,
+   3
+  ],
+  [
+   156150,
+   4
+  ],
+  [
+   164150,
+   5
+  ],
+  [
+   172150,
+   6
+  ],
+  [
+   180150,
+   7
+  ],
+  [
+   188150,
+   8
+  ],
+  [
+   196150,
+   9
+  ],
+  [
+   204150,
+   10
+  ],
+  [
+   212150,
+   11
+  ],
+  [
+   220150,
+   12
+  ]
+ ],
+ "slots": [
+  {
+   "slot": 1,
+   "label": "静置",
+   "start_ms": 124150,
+   "end_ms": 132150,
+   "video_start_s": 2.274,
+   "video_end_s": 10.274
+  },
+  {
+   "slot": 2,
+   "label": "倾斜X(pitch)",
+   "start_ms": 132150,
+   "end_ms": 140150,
+   "video_start_s": 10.274,
+   "video_end_s": 18.274
+  },
+  {
+   "slot": 3,
+   "label": "回中",
+   "start_ms": 140150,
+   "end_ms": 148150,
+   "video_start_s": 18.274,
+   "video_end_s": 26.274
+  },
+  {
+   "slot": 4,
+   "label": "倾斜Y(roll)",
+   "start_ms": 148150,
+   "end_ms": 156150,
+   "video_start_s": 26.274,
+   "video_end_s": 34.274
+  },
+  {
+   "slot": 5,
+   "label": "回中",
+   "start_ms": 156150,
+   "end_ms": 164150,
+   "video_start_s": 34.274,
+   "video_end_s": 42.274
+  },
+  {
+   "slot": 6,
+   "label": "绕Z旋转",
+   "start_ms": 164150,
+   "end_ms": 172150,
+   "video_start_s": 42.274,
+   "video_end_s": 50.274
+  },
+  {
+   "slot": 7,
+   "label": "快晃",
+   "start_ms": 172150,
+   "end_ms": 180150,
+   "video_start_s": 50.274,
+   "video_end_s": 58.274
+  },
+  {
+   "slot": 8,
+   "label": "抬起放下",
+   "start_ms": 180150,
+   "end_ms": 188150,
+   "video_start_s": 58.274,
+   "video_end_s": 66.274
+  },
+  {
+   "slot": 9,
+   "label": "轻敲",
+   "start_ms": 188150,
+   "end_ms": 196150,
+   "video_start_s": 66.274,
+   "video_end_s": 74.274
+  },
+  {
+   "slot": 10,
+   "label": "盖光",
+   "start_ms": 196150,
+   "end_ms": 204150,
+   "video_start_s": 74.274,
+   "video_end_s": 82.274
+  },
+  {
+   "slot": 11,
+   "label": "松开",
+   "start_ms": 204150,
+   "end_ms": 212150,
+   "video_start_s": 82.274,
+   "video_end_s": 90.274
+  },
+  {
+   "slot": 12,
+   "label": "吹气",
+   "start_ms": 212150,
+   "end_ms": 220150,
+   "video_start_s": 90.274,
+   "video_end_s": 98.274
+  }
+ ]
+}

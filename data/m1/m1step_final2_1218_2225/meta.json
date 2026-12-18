@@ -1,0 +1,57 @@
+{
+ "tag": "m1step_final2_1218_2225",
+ "mode": "step_tracking",
+ "port": "COM4",
+ "baud": 115200,
+ "camera_index": 0,
+ "width": 640,
+ "height": 480,
+ "exposure_set": -11.0,
+ "gain_set": 0.0,
+ "roi_xyxy": [
+  168,
+  330,
+  400,
+  480
+ ],
+ "calibration": "calibration_inline.csv",
+ "targets": [
+  [
+   100.0,
+   8.0
+  ],
+  [
+   110.0,
+   8.0
+  ],
+  [
+   120.0,
+   8.0
+  ],
+  [
+   110.0,
+   8.0
+  ],
+  [
+   100.0,
+   8.0
+  ]
+ ],
+ "step_sec": 8.0,
+ "controller": {
+  "type": "feedforward + PI/PID",
+  "kp": 0.04,
+  "ki": 0.1,
+  "kd": 0.0,
+  "alpha": 0.5,
+  "apply_period": 0.1,
+  "deadband": 2,
+  "median": 5
+ },
+ "rows": 1277,
+ "fps_est": 29.92544720951445,
+ "p_echoes": 1671,
+ "wdog": 0,
+ "calibration_mode": "inline",
+ "notes": "Controller used in-session calibration; M1a step range 100-120 ROI gray."
+}

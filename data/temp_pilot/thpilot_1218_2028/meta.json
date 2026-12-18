@@ -1,0 +1,196 @@
+{
+ "tag": "thpilot_1218_2028",
+ "kind": "temp_humidity_pilot",
+ "firmware": "v6 LED-off sensors-only",
+ "port": "COM4",
+ "baud": 115200,
+ "protocol": [
+  {
+   "id": "prep",
+   "kind": "prep",
+   "label": "准备（20s 后开始）",
+   "secs": 20,
+   "hint": "流程：基线30s → 3轮〔干手15/恢复20，手罩15/恢复25，吹气6/恢复45（去水龙头准备湿手），湿手15/恢复40〕\n高音短响×2=开始动作；低音长响×1=动作结束。手别碰板子、别滴水。"
+  },
+  {
+   "id": "baseline",
+   "kind": "rest",
+   "label": "基线（不动）",
+   "secs": 30,
+   "hint": "手离开板子，保持不动"
+  },
+  {
+   "id": "dry_1",
+   "kind": "action",
+   "label": "第 1 次：干手靠近",
+   "secs": 15,
+   "hint": "手掌悬在 AHT20 上方 5–10 cm，别碰板子"
+  },
+  {
+   "id": "rec_dry_1",
+   "kind": "rest",
+   "label": "撤走手，恢复",
+   "secs": 20,
+   "hint": "手远离板子"
+  },
+  {
+   "id": "cup_1",
+   "kind": "action",
+   "label": "第 1 次：手罩住传感器",
+   "secs": 15,
+   "hint": "手在传感器上方弯成罩子，3–5 cm，别碰板子"
+  },
+  {
+   "id": "rec_cup_1",
+   "kind": "rest",
+   "label": "撤走手，恢复",
+   "secs": 25,
+   "hint": "手远离板子"
+  },
+  {
+   "id": "blow_1",
+   "kind": "action",
+   "label": "第 1 次：对着传感器吹气",
+   "secs": 6,
+   "hint": "嘴距 5–10 cm，轻吹，不要溅到板子"
+  },
+  {
+   "id": "rec_blow_1",
+   "kind": "rest",
+   "label": "恢复；去水龙头准备湿手",
+   "secs": 45,
+   "hint": "手远离；可去水龙头冲湿双手，甩掉滴水后回来；板旁有水/湿巾也行"
+  },
+  {
+   "id": "wet_1",
+   "kind": "action",
+   "label": "第 1 次：湿手靠近",
+   "secs": 15,
+   "hint": "湿手悬在 AHT20 上方 5–10 cm，别滴水、别碰板子"
+  },
+  {
+   "id": "rec_wet_1",
+   "kind": "rest",
+   "label": "撤走手，擦干/恢复",
+   "secs": 40,
+   "hint": "手远离板子并擦干；准备下一次"
+  },
+  {
+   "id": "dry_2",
+   "kind": "action",
+   "label": "第 2 次：干手靠近",
+   "secs": 15,
+   "hint": "手掌悬在 AHT20 上方 5–10 cm，别碰板子"
+  },
+  {
+   "id": "rec_dry_2",
+   "kind": "rest",
+   "label": "撤走手，恢复",
+   "secs": 20,
+   "hint": "手远离板子"
+  },
+  {
+   "id": "cup_2",
+   "kind": "action",
+   "label": "第 2 次：手罩住传感器",
+   "secs": 15,
+   "hint": "手在传感器上方弯成罩子，3–5 cm，别碰板子"
+  },
+  {
+   "id": "rec_cup_2",
+   "kind": "rest",
+   "label": "撤走手，恢复",
+   "secs": 25,
+   "hint": "手远离板子"
+  },
+  {
+   "id": "blow_2",
+   "kind": "action",
+   "label": "第 2 次：对着传感器吹气",
+   "secs": 6,
+   "hint": "嘴距 5–10 cm，轻吹，不要溅到板子"
+  },
+  {
+   "id": "rec_blow_2",
+   "kind": "rest",
+   "label": "恢复；去水龙头准备湿手",
+   "secs": 45,
+   "hint": "手远离；可去水龙头冲湿双手，甩掉滴水后回来；板旁有水/湿巾也行"
+  },
+  {
+   "id": "wet_2",
+   "kind": "action",
+   "label": "第 2 次：湿手靠近",
+   "secs": 15,
+   "hint": "湿手悬在 AHT20 上方 5–10 cm，别滴水、别碰板子"
+  },
+  {
+   "id": "rec_wet_2",
+   "kind": "rest",
+   "label": "撤走手，擦干/恢复",
+   "secs": 40,
+   "hint": "手远离板子并擦干；准备下一次"
+  },
+  {
+   "id": "dry_3",
+   "kind": "action",
+   "label": "第 3 次：干手靠近",
+   "secs": 15,
+   "hint": "手掌悬在 AHT20 上方 5–10 cm，别碰板子"
+  },
+  {
+   "id": "rec_dry_3",
+   "kind": "rest",
+   "label": "撤走手，恢复",
+   "secs": 20,
+   "hint": "手远离板子"
+  },
+  {
+   "id": "cup_3",
+   "kind": "action",
+   "label": "第 3 次：手罩住传感器",
+   "secs": 15,
+   "hint": "手在传感器上方弯成罩子，3–5 cm，别碰板子"
+  },
+  {
+   "id": "rec_cup_3",
+   "kind": "rest",
+   "label": "撤走手，恢复",
+   "secs": 25,
+   "hint": "手远离板子"
+  },
+  {
+   "id": "blow_3",
+   "kind": "action",
+   "label": "第 3 次：对着传感器吹气",
+   "secs": 6,
+   "hint": "嘴距 5–10 cm，轻吹，不要溅到板子"
+  },
+  {
+   "id": "rec_blow_3",
+   "kind": "rest",
+   "label": "恢复；去水龙头准备湿手",
+   "secs": 45,
+   "hint": "手远离；可去水龙头冲湿双手，甩掉滴水后回来；板旁有水/湿巾也行"
+  },
+  {
+   "id": "wet_3",
+   "kind": "action",
+   "label": "第 3 次：湿手靠近",
+   "secs": 15,
+   "hint": "湿手悬在 AHT20 上方 5–10 cm，别滴水、别碰板子"
+  },
+  {
+   "id": "rec_wet_3",
+   "kind": "rest",
+   "label": "撤走手，擦干/恢复",
+   "secs": 40,
+   "hint": "手远离板子并擦干；准备下一次"
+  }
+ ],
+ "total_planned_secs": 593,
+ "start_host_time": 1797596932.7323527,
+ "end_host_time": 1797597487.3411515,
+ "csv": "C:\\Users\\25713\\Documents\\deepseek-harness\\default-workspace\\spark_phys\\data\\thpilot_1218_2028\\sensors.csv",
+ "events": "C:\\Users\\25713\\Documents\\deepseek-harness\\default-workspace\\spark_phys\\data\\thpilot_1218_2028\\events.json"
+}

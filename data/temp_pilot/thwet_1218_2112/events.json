@@ -1,0 +1,70 @@
+[
+ {
+  "index": 0,
+  "id": "prep",
+  "kind": "prep",
+  "label": "准备（8s 后开始）",
+  "hint": "湿手延迟测试（半时长）：基线30s → 湿手靠近60s → 撤手观察60s\n确保手已达到湿手状态；基线期间手离开板子；别滴水、别碰板子。",
+  "planned_secs": 8,
+  "start_host_time": 1797599524.971024,
+  "start_board_ms": 1228183,
+  "start_line_kind": "I",
+  "start_line_host_time": 1797599524.961668,
+  "end_host_time": 1797599533.0646703,
+  "end_board_ms": 1236283,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 1,
+  "id": "baseline",
+  "kind": "rest",
+  "label": "基线（30s，不动）",
+  "hint": "手离开板子，保持不动；准备进入湿手阶段",
+  "planned_secs": 30,
+  "start_host_time": 1797599533.0646703,
+  "start_board_ms": 1236283,
+  "start_line_kind": "I",
+  "start_line_host_time": 1797599533.0617042,
+  "end_host_time": 1797599563.1065152,
+  "end_board_ms": 1266323,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 2,
+  "id": "wet_60",
+  "kind": "action",
+  "label": "湿手靠近（保持 60 秒）",
+  "hint": "正对 AHT20/U8（板子左下角、PMOD1 下方黑色小方块）上方约 2–5 cm；保持湿、别碰板子、别滴水",
+  "planned_secs": 60,
+  "start_host_time": 1797599563.1079378,
+  "start_board_ms": 1266323,
+  "start_line_kind": "I",
+  "start_line_host_time": 1797599563.1015167,
+  "end_host_time": 1797599623.143765,
+  "end_board_ms": 1326363,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 3,
+  "id": "observe",
+  "kind": "rest",
+  "label": "撤手，继续观察（60s，不要关窗）",
+  "hint": "手离开板子，保持不动；屏幕会自动结束",
+  "planned_secs": 60,
+  "start_host_time": 1797599623.1462092,
+  "start_board_ms": 1326369,
+  "start_line_kind": "L",
+  "start_line_host_time": 1797599623.1462092,
+  "end_host_time": 1797599683.2145967,
+  "end_board_ms": 1386433,
+  "end_line_kind": "I"
+ },
+ {
+  "index": 4,
+  "id": "end",
+  "kind": "end",
+  "label": "采集结束",
+  "start_host_time": 1797599683.2145967,
+  "start_board_ms": 1386433
+ }
+]

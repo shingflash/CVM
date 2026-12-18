@@ -1,0 +1,42 @@
+{
+ "tag": "thwet_1218_2050",
+ "kind": "wet_hand_delay_test",
+ "firmware": "v6 LED-off sensors-only",
+ "port": "COM4",
+ "baud": 115200,
+ "protocol": [
+  {
+   "id": "prep",
+   "kind": "prep",
+   "label": "准备（15s 后开始）",
+   "secs": 15,
+   "hint": "湿手延迟测试：基线60s → 湿手靠近120s → 撤手观察120s\n确保手已达到湿手状态；基线期间手离开板子；别滴水、别碰板子。"
+  },
+  {
+   "id": "baseline",
+   "kind": "rest",
+   "label": "基线（60s，不动）",
+   "secs": 60,
+   "hint": "手离开板子，保持不动；准备进入湿手阶段"
+  },
+  {
+   "id": "wet_120",
+   "kind": "action",
+   "label": "湿手靠近（保持 2 分钟）",
+   "secs": 120,
+   "hint": "湿手悬在传感器上方约 2–5 cm，保持湿、别碰板子、别滴水；尽量保持位置不动"
+  },
+  {
+   "id": "observe",
+   "kind": "rest",
+   "label": "撤手，继续观察（不要关窗）",
+   "secs": 120,
+   "hint": "手离开板子，保持不动；屏幕会自动结束"
+  }
+ ],
+ "total_planned_secs": 315,
+ "start_host_time": 1797598303.877129,
+ "end_host_time": 1797598619.063501,
+ "csv": "C:\\Users\\25713\\Documents\\deepseek-harness\\default-workspace\\spark_phys\\data\\thwet_1218_2050\\sensors.csv",
+ "events": "C:\\Users\\25713\\Documents\\deepseek-harness\\default-workspace\\spark_phys\\data\\thwet_1218_2050\\events.json"
+}

@@ -1,0 +1,167 @@
+{
+ "config": {
+  "W": 30,
+  "H": 15,
+  "N_ACT": 5,
+  "in_dim": 270,
+  "device": "cuda",
+  "rounds": [
+   [
+    "old_orig",
+    "selfex_cam_1930",
+    "orig"
+   ],
+   [
+    "old_r2_orig",
+    "selfex_cam_r2_orig",
+    "orig"
+   ],
+   [
+    "old_dist",
+    "selfex_cam_r3_dist",
+    "dist"
+   ],
+   [
+    "old_close",
+    "selfex_cam_r4_close",
+    "close"
+   ],
+   [
+    "old_far",
+    "selfex_cam_r5_far",
+    "far"
+   ],
+   [
+    "new_orig",
+    "selfex_cam_1218_orig",
+    "orig"
+   ],
+   [
+    "new_r2_orig",
+    "selfex_cam_1218_r2_orig",
+    "orig"
+   ],
+   [
+    "new_r3_orig",
+    "selfex_cam_1218_r3_orig",
+    "orig"
+   ],
+   [
+    "new_r4_orig",
+    "selfex_cam_1218_r4_orig",
+    "orig"
+   ],
+   [
+    "new_r5_orig",
+    "selfex_cam_1218_r5_orig",
+    "orig"
+   ]
+  ],
+  "configs": {
+   "cont_float": {
+    "kind": "float",
+    "bits": 256,
+    "tokens": 1,
+    "note": "d=8 float32 upper bound 256 bit/token"
+   },
+   "discrete_super_b16": {
+    "kind": "vq",
+    "K": 65536,
+    "M": 1,
+    "bits": 16,
+    "tokens": 1
+   }
+  },
+  "actions": [
+   "no_action",
+   "shuffle"
+  ],
+  "seeds": [
+   0
+  ],
+  "folds": [
+   0
+  ],
+  "max_epochs": 10,
+  "patience": 3,
+  "note": "round_z per round; LOO; old_dist is dist cross-distance fold"
+ },
+ "runs": [
+  {
+   "group": "cont_float",
+   "kind": "float",
+   "bits": 256,
+   "tokens": 1,
+   "action": "no_action",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.18282675743103027,
+   "mse": 0.8068209290504456,
+   "params": 77591,
+   "best_epoch": 6,
+   "val_mse": 0.81719970703125,
+   "code_usage_nonzero": null,
+   "elapsed_s": 4.2349090576171875
+  },
+  {
+   "group": "cont_float",
+   "kind": "float",
+   "bits": 256,
+   "tokens": 1,
+   "action": "shuffle",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.1676921248435974,
+   "mse": 0.8217637538909912,
+   "params": 77591,
+   "best_epoch": 2,
+   "val_mse": 0.8190099000930786,
+   "code_usage_nonzero": null,
+   "elapsed_s": 0.9876511096954346
+  },
+  {
+   "group": "discrete_super_b16",
+   "kind": "vq",
+   "bits": 16,
+   "tokens": 1,
+   "action": "no_action",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.16921722888946533,
+   "mse": 0.8202579617500305,
+   "params": 601879,
+   "best_epoch": 8,
+   "val_mse": 0.8206763863563538,
+   "code_usage_nonzero": [
+    445
+   ],
+   "elapsed_s": 3.647533416748047
+  },
+  {
+   "group": "discrete_super_b16",
+   "kind": "vq",
+   "bits": 16,
+   "tokens": 1,
+   "action": "shuffle",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.16055750846862793,
+   "mse": 0.828808069229126,
+   "params": 601879,
+   "best_epoch": 3,
+   "val_mse": 0.835688591003418,
+   "code_usage_nonzero": [
+    272
+   ],
+   "elapsed_s": 1.9866302013397217
+  }
+ ]
+}

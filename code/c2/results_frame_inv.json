@@ -1,0 +1,370 @@
+{
+ "note": "minimal trace-level reference-frame test; SE(2) image augmentation is a proxy, not full SE(3) equivariance",
+ "src": [
+  [
+   "old_orig",
+   "selfex_cam_1930"
+  ],
+  [
+   "old_r2_orig",
+   "selfex_cam_r2_orig"
+  ]
+ ],
+ "targets": [
+  "old_dist",
+  "old_close",
+  "old_far"
+ ],
+ "epochs": 60,
+ "patience": 8,
+ "variants": {
+  "abs": {
+   "variant": "abs",
+   "mode": "abs",
+   "aug": false,
+   "seeds": [
+    0,
+    1
+   ],
+   "n_train": 4786,
+   "n_val": 845,
+   "n_params": 77591,
+   "targets": [
+    {
+     "seed": 0,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.8716435432434082,
+     "r2_norm": 0.8016618490219116,
+     "mse_norm": 0.19015279412269592,
+     "mse_raw": 111.35548400878906,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 0,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.6118927001953125,
+     "r2_norm": 0.4151034355163574,
+     "mse_norm": 1.3449170589447021,
+     "mse_raw": 5459.0625,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 0,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.883062481880188,
+     "r2_norm": 0.820680558681488,
+     "mse_norm": 0.18252146244049072,
+     "mse_raw": 1.9286810159683228,
+     "persistence_mse_raw": 16.49325942993164
+    },
+    {
+     "seed": 1,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.8667101263999939,
+     "r2_norm": 0.7940386533737183,
+     "mse_norm": 0.19746138155460358,
+     "mse_raw": 115.6354751586914,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 1,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.6026519536972046,
+     "r2_norm": 0.40117722749710083,
+     "mse_norm": 1.3769391775131226,
+     "mse_raw": 5589.04150390625,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 1,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.8804404735565186,
+     "r2_norm": 0.8166598677635193,
+     "mse_norm": 0.18661394715309143,
+     "mse_raw": 1.9719257354736328,
+     "persistence_mse_raw": 16.49325942993164
+    }
+   ],
+   "models": [
+    {
+     "seed": 0,
+     "best_val_mse": 0.1915152668952942,
+     "best_epoch": 12
+    },
+    {
+     "seed": 1,
+     "best_val_mse": 0.19556507468223572,
+     "best_epoch": 14
+    }
+   ],
+   "elapsed_s": 4.495548963546753
+  },
+  "rel": {
+   "variant": "rel",
+   "mode": "rel",
+   "aug": false,
+   "seeds": [
+    0,
+    1
+   ],
+   "n_train": 4786,
+   "n_val": 845,
+   "n_params": 77591,
+   "targets": [
+    {
+     "seed": 0,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.7899765968322754,
+     "r2_norm": 0.5599031448364258,
+     "mse_norm": 2.25264310836792,
+     "mse_raw": 182.20555114746094,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 0,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.3742838501930237,
+     "r2_norm": -0.054575204849243164,
+     "mse_norm": 3087545088.0,
+     "mse_raw": 8801.234375,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 0,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.8174409866333008,
+     "r2_norm": 0.08108878135681152,
+     "mse_norm": 39.04386520385742,
+     "mse_raw": 3.010993719100952,
+     "persistence_mse_raw": 16.49325942993164
+    },
+    {
+     "seed": 1,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.7957857251167297,
+     "r2_norm": 0.5359498262405396,
+     "mse_norm": 2.3752481937408447,
+     "mse_raw": 177.1658935546875,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 1,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.4074791669845581,
+     "r2_norm": -0.054575443267822266,
+     "mse_norm": 3087545856.0,
+     "mse_raw": 8334.3134765625,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 1,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.8264312148094177,
+     "r2_norm": 0.07827413082122803,
+     "mse_norm": 39.163455963134766,
+     "mse_raw": 2.862715244293213,
+     "persistence_mse_raw": 16.49325942993164
+    }
+   ],
+   "models": [
+    {
+     "seed": 0,
+     "best_val_mse": 0.5496031045913696,
+     "best_epoch": 12
+    },
+    {
+     "seed": 1,
+     "best_val_mse": 0.5539106130599976,
+     "best_epoch": 7
+    }
+   ],
+   "elapsed_s": 1.928508996963501
+  },
+  "abs_aug": {
+   "variant": "abs_aug",
+   "mode": "abs",
+   "aug": true,
+   "seeds": [
+    0,
+    1
+   ],
+   "n_train": 33502,
+   "n_val": 5915,
+   "n_params": 77591,
+   "targets": [
+    {
+     "seed": 0,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.8496914505958557,
+     "r2_norm": 0.7677410840988159,
+     "mse_norm": 0.22267365455627441,
+     "mse_raw": 130.40003967285156,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 0,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.6155109405517578,
+     "r2_norm": 0.42055630683898926,
+     "mse_norm": 1.332378625869751,
+     "mse_raw": 5408.16845703125,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 0,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.8753200173377991,
+     "r2_norm": 0.8088077902793884,
+     "mse_norm": 0.1946062445640564,
+     "mse_raw": 2.0563793182373047,
+     "persistence_mse_raw": 16.49325942993164
+    },
+    {
+     "seed": 1,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.8532966375350952,
+     "r2_norm": 0.7733119130134583,
+     "mse_norm": 0.21733275055885315,
+     "mse_raw": 127.27236938476562,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 1,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.6048040986061096,
+     "r2_norm": 0.4044206738471985,
+     "mse_norm": 1.369481086730957,
+     "mse_raw": 5558.76904296875,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 1,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.8733608722686768,
+     "r2_norm": 0.8058035373687744,
+     "mse_norm": 0.19766414165496826,
+     "mse_raw": 2.0886917114257812,
+     "persistence_mse_raw": 16.49325942993164
+    }
+   ],
+   "models": [
+    {
+     "seed": 0,
+     "best_val_mse": 0.3120035231113434,
+     "best_epoch": 2
+    },
+    {
+     "seed": 1,
+     "best_val_mse": 0.3101164698600769,
+     "best_epoch": 2
+    }
+   ],
+   "elapsed_s": 14.75300407409668
+  },
+  "rel_aug": {
+   "variant": "rel_aug",
+   "mode": "rel",
+   "aug": true,
+   "seeds": [
+    0,
+    1
+   ],
+   "n_train": 33502,
+   "n_val": 5915,
+   "n_params": 77591,
+   "targets": [
+    {
+     "seed": 0,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.7595092058181763,
+     "r2_norm": 0.5376313924789429,
+     "mse_norm": 2.366641044616699,
+     "mse_raw": 208.63751220703125,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 0,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.2493489384651184,
+     "r2_norm": -0.054576754570007324,
+     "mse_norm": 3087549696.0,
+     "mse_raw": 10558.55078125,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 0,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.7934502959251404,
+     "r2_norm": 0.0833699107170105,
+     "mse_norm": 38.94694137573242,
+     "mse_raw": 3.4066779613494873,
+     "persistence_mse_raw": 16.49325942993164
+    },
+    {
+     "seed": 1,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.7742700576782227,
+     "r2_norm": 0.5351370573043823,
+     "mse_norm": 2.379408597946167,
+     "mse_raw": 195.83180236816406,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 1,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.2845228314399719,
+     "r2_norm": -0.054576992988586426,
+     "mse_norm": 3087550208.0,
+     "mse_raw": 10063.7998046875,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 1,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.7989270687103271,
+     "r2_norm": 0.07836353778839111,
+     "mse_norm": 39.1596565246582,
+     "mse_raw": 3.316347599029541,
+     "persistence_mse_raw": 16.49325942993164
+    }
+   ],
+   "models": [
+    {
+     "seed": 0,
+     "best_val_mse": 0.5886669754981995,
+     "best_epoch": 10
+    },
+    {
+     "seed": 1,
+     "best_val_mse": 0.6008268594741821,
+     "best_epoch": 2
+    }
+   ],
+   "elapsed_s": 10.58597707748413
+  }
+ }
+}

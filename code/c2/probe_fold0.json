@@ -1,0 +1,309 @@
+{
+ "config": {
+  "W": 30,
+  "H": 15,
+  "N_ACT": 5,
+  "in_dim": 270,
+  "device": "cuda",
+  "rounds": [
+   [
+    "old_orig",
+    "selfex_cam_1930",
+    "orig"
+   ],
+   [
+    "old_r2_orig",
+    "selfex_cam_r2_orig",
+    "orig"
+   ],
+   [
+    "old_dist",
+    "selfex_cam_r3_dist",
+    "dist"
+   ],
+   [
+    "old_close",
+    "selfex_cam_r4_close",
+    "close"
+   ],
+   [
+    "old_far",
+    "selfex_cam_r5_far",
+    "far"
+   ],
+   [
+    "new_orig",
+    "selfex_cam_1218_orig",
+    "orig"
+   ],
+   [
+    "new_r2_orig",
+    "selfex_cam_1218_r2_orig",
+    "orig"
+   ],
+   [
+    "new_r3_orig",
+    "selfex_cam_1218_r3_orig",
+    "orig"
+   ],
+   [
+    "new_r4_orig",
+    "selfex_cam_1218_r4_orig",
+    "orig"
+   ],
+   [
+    "new_r5_orig",
+    "selfex_cam_1218_r5_orig",
+    "orig"
+   ]
+  ],
+  "configs": {
+   "cont_float": {
+    "kind": "float",
+    "bits": 256,
+    "tokens": 1,
+    "note": "d=8 float32 upper bound 256 bit/token"
+   },
+   "cont_quant_b8": {
+    "kind": "quant",
+    "b": 1,
+    "bits": 8,
+    "tokens": 1
+   },
+   "cont_quant_b16": {
+    "kind": "quant",
+    "b": 2,
+    "bits": 16,
+    "tokens": 1
+   },
+   "cont_quant_b32": {
+    "kind": "quant",
+    "b": 4,
+    "bits": 32,
+    "tokens": 1
+   },
+   "discrete_vq_b8": {
+    "kind": "vq",
+    "K": 256,
+    "M": 1,
+    "bits": 8,
+    "tokens": 1
+   },
+   "discrete_vq_b16": {
+    "kind": "vq",
+    "K": 256,
+    "M": 2,
+    "bits": 16,
+    "tokens": 2
+   },
+   "discrete_vq_b32": {
+    "kind": "vq",
+    "K": 256,
+    "M": 4,
+    "bits": 32,
+    "tokens": 4
+   },
+   "discrete_super_b16": {
+    "kind": "vq",
+    "K": 65536,
+    "M": 1,
+    "bits": 16,
+    "tokens": 1
+   },
+   "ridge_window": {
+    "kind": "ridge",
+    "bits": 8640,
+    "tokens": 0,
+    "note": "270 dims x float32 upper bound"
+   }
+  },
+  "actions": [
+   "future"
+  ],
+  "seeds": [
+   0
+  ],
+  "folds": [
+   0
+  ],
+  "max_epochs": 40,
+  "patience": 6,
+  "note": "round_z per round; LOO; old_dist is dist cross-distance fold"
+ },
+ "runs": [
+  {
+   "group": "cont_float",
+   "kind": "float",
+   "bits": 256,
+   "tokens": 1,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8602768778800964,
+   "mse": 0.1379530429840088,
+   "params": 77591,
+   "best_epoch": 6,
+   "val_mse": 0.22026488184928894,
+   "code_usage_nonzero": null,
+   "elapsed_s": 4.049956560134888
+  },
+  {
+   "group": "cont_quant_b8",
+   "kind": "quant",
+   "bits": 8,
+   "tokens": 1,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.7578161954879761,
+   "mse": 0.23911572992801666,
+   "params": 77591,
+   "best_epoch": 11,
+   "val_mse": 0.2916332185268402,
+   "code_usage_nonzero": null,
+   "elapsed_s": 2.9000213146209717
+  },
+  {
+   "group": "cont_quant_b16",
+   "kind": "quant",
+   "bits": 16,
+   "tokens": 1,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8257840871810913,
+   "mse": 0.17200881242752075,
+   "params": 77591,
+   "best_epoch": 15,
+   "val_mse": 0.2303580343723297,
+   "code_usage_nonzero": null,
+   "elapsed_s": 3.351633310317993
+  },
+  {
+   "group": "cont_quant_b32",
+   "kind": "quant",
+   "bits": 32,
+   "tokens": 1,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8421900868415833,
+   "mse": 0.15581071376800537,
+   "params": 77591,
+   "best_epoch": 15,
+   "val_mse": 0.21745795011520386,
+   "code_usage_nonzero": null,
+   "elapsed_s": 3.209733724594116
+  },
+  {
+   "group": "discrete_vq_b8",
+   "kind": "vq",
+   "bits": 8,
+   "tokens": 1,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.7540602684020996,
+   "mse": 0.2428240031003952,
+   "params": 79639,
+   "best_epoch": 40,
+   "val_mse": 0.3041445314884186,
+   "code_usage_nonzero": [
+    76
+   ],
+   "elapsed_s": 9.80390191078186
+  },
+  {
+   "group": "discrete_vq_b16",
+   "kind": "vq",
+   "bits": 16,
+   "tokens": 2,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8178424835205078,
+   "mse": 0.17984987795352936,
+   "params": 81687,
+   "best_epoch": 26,
+   "val_mse": 0.24037612974643707,
+   "code_usage_nonzero": [
+    25,
+    190
+   ],
+   "elapsed_s": 10.064623355865479
+  },
+  {
+   "group": "discrete_vq_b32",
+   "kind": "vq",
+   "bits": 32,
+   "tokens": 4,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8451884388923645,
+   "mse": 0.15285030007362366,
+   "params": 85783,
+   "best_epoch": 23,
+   "val_mse": 0.22190135717391968,
+   "code_usage_nonzero": [
+    45,
+    109,
+    253,
+    247
+   ],
+   "elapsed_s": 11.78169846534729
+  },
+  {
+   "group": "discrete_super_b16",
+   "kind": "vq",
+   "bits": 16,
+   "tokens": 1,
+   "action": "future",
+   "seed": 0,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.7503855228424072,
+   "mse": 0.246452197432518,
+   "params": 601879,
+   "best_epoch": 38,
+   "val_mse": 0.3094555139541626,
+   "code_usage_nonzero": [
+    67
+   ],
+   "elapsed_s": 11.624358415603638
+  },
+  {
+   "group": "ridge_window",
+   "kind": "ridge",
+   "bits": 8640,
+   "tokens": 0,
+   "action": "future",
+   "seed": null,
+   "fold": 0,
+   "test_round": "old_orig",
+   "test_condition": "orig",
+   "r2": 0.8814711570739746,
+   "mse": 0.11702726781368256,
+   "params": 4065,
+   "best_epoch": null,
+   "val_mse": null,
+   "alpha": 100.0,
+   "elapsed_s": 0.41443586349487305
+  }
+ ]
+}

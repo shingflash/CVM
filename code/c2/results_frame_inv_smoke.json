@@ -1,0 +1,73 @@
+{
+ "note": "minimal trace-level reference-frame test; SE(2) image augmentation is a proxy, not full SE(3) equivariance",
+ "src": [
+  [
+   "old_orig",
+   "selfex_cam_1930"
+  ],
+  [
+   "old_r2_orig",
+   "selfex_cam_r2_orig"
+  ]
+ ],
+ "targets": [
+  "old_dist",
+  "old_close",
+  "old_far"
+ ],
+ "epochs": 2,
+ "patience": 8,
+ "variants": {
+  "abs": {
+   "variant": "abs",
+   "mode": "abs",
+   "aug": false,
+   "seeds": [
+    0
+   ],
+   "n_train": 4786,
+   "n_val": 845,
+   "n_params": 77591,
+   "targets": [
+    {
+     "seed": 0,
+     "key": "old_dist",
+     "cond": "dist",
+     "skill": 0.715161919593811,
+     "r2_norm": 0.5598642826080322,
+     "mse_norm": 0.42197147011756897,
+     "mse_raw": 247.11097717285156,
+     "persistence_mse_raw": 867.5489501953125
+    },
+    {
+     "seed": 0,
+     "key": "old_close",
+     "cond": "close",
+     "skill": 0.5075861215591431,
+     "r2_norm": 0.25790852308273315,
+     "mse_norm": 1.706372618675232,
+     "mse_raw": 6926.22314453125,
+     "persistence_mse_raw": 14065.857421875
+    },
+    {
+     "seed": 0,
+     "key": "old_far",
+     "cond": "far",
+     "skill": 0.7309536933898926,
+     "r2_norm": 0.5874273180961609,
+     "mse_norm": 0.419939786195755,
+     "mse_raw": 4.437449932098389,
+     "persistence_mse_raw": 16.49325942993164
+    }
+   ],
+   "models": [
+    {
+     "seed": 0,
+     "best_val_mse": 0.4544473886489868,
+     "best_epoch": 2
+    }
+   ],
+   "elapsed_s": 2.4580206871032715
+  }
+ }
+}

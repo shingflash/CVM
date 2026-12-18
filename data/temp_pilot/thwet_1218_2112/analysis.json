@@ -1,0 +1,17 @@
+{
+ "tag": "thwet_1218_2112",
+ "baseline_T_std": 0.05399127217675438,
+ "baseline_RH_std": 0.15810261472097464,
+ "baseline_AH_std": 0.04073524781940472,
+ "baseline_T_mean": 15.147666666666668,
+ "baseline_RH_mean": 56.28966666666667,
+ "baseline_AH_mean": 7.268552853739098,
+ "wet_T_mean": 15.218333333333334,
+ "wet_RH_mean": 57.43416666666666,
+ "wet_AH_mean": 7.4487640811685365,
+ "observe_T_mean": 15.162622950819673,
+ "observe_RH_mean": 56.373934426229525,
+ "observe_AH_mean": 7.286738078399491,
+ "wet_AH_absmax": 7.650690328938079,
+ "observe_AH_absmax": 7.644743275531861
+}

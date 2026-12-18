@@ -1,0 +1,54 @@
+{
+ "tag": "m1step_1218_2200",
+ "mode": "step_tracking",
+ "port": "COM4",
+ "baud": 115200,
+ "camera_index": 0,
+ "width": 640,
+ "height": 480,
+ "exposure_set": -11.0,
+ "gain_set": 0.0,
+ "roi_xyxy": [
+  168,
+  330,
+  400,
+  480
+ ],
+ "calibration": "m1cal_1218_2140",
+ "targets": [
+  [
+   60.0,
+   8.0
+  ],
+  [
+   90.0,
+   8.0
+  ],
+  [
+   120.0,
+   8.0
+  ],
+  [
+   90.0,
+   8.0
+  ],
+  [
+   60.0,
+   8.0
+  ]
+ ],
+ "step_sec": 8.0,
+ "controller": {
+  "type": "feedforward + PI/PID",
+  "kp": 0.04,
+  "ki": 0.02,
+  "kd": 0.0,
+  "alpha": 0.5,
+  "apply_period": 0.1,
+  "deadband": 1
+ },
+ "rows": 1282,
+ "fps_est": 30.08503429349026,
+ "p_echoes": 1284,
+ "wdog": 0
+}

@@ -1,0 +1,22 @@
+{
+ "tag": "m1lat_1218_2205",
+ "mode": "latency",
+ "port": "COM4",
+ "baud": 115200,
+ "exposure_set": -11.0,
+ "gain_set": 0.0,
+ "roi_xyxy": [
+  168,
+  330,
+  400,
+  480
+ ],
+ "level_on": 64,
+ "cycles": 5,
+ "lead_s": 1.2,
+ "hold_s": 0.9,
+ "rows": 330,
+ "fps_est": 30.347588692436517,
+ "p_echoes": 331,
+ "wdog": 0
+}

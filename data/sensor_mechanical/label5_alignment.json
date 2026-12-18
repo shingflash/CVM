@@ -1,0 +1,14 @@
+{
+  "cycle": "label5",
+  "video": "F:\\ai_sensor_data\\webcam_label5.mp4",
+  "csv": "F:\\ai_sensor_data\\spark_label5_1915.csv",
+  "video_duration_s": 159.696,
+  "audio_decoded_duration_s": 142.912,
+  "audio_note": "wav extraction yields 142.9s; beeps K0..K10 audible, K11/K12 missing in audio tail",
+  "method": "beep grid on 1.2-4.5kHz band-passed audio; 11 beeps matched at 8s spacing",
+  "offset_s": 862.42,
+  "formula": "video_t = board_ms/1000 - 862.42",
+  "k0_board_ms": 913580,
+  "k0_video_s": 51.16,
+  "k12_video_s": 147.16
+}

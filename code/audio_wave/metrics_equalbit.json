@@ -1,0 +1,453 @@
+{
+ "n_frames": 2783,
+ "n_train": 2450,
+ "n_val": 333,
+ "device": "cuda",
+ "epochs": 60,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "note": "VQ K=256 gives exactly log2(K)=8 bit/codebook; M=1,2,4 -> 8/16/32 bit/token. Continuous d=8 with uniform quantization b=1,2,4 gives 8/16/32 bit/token.",
+ "vq": [
+  {
+   "d": 8,
+   "K": 256,
+   "M": 1,
+   "bits": 8,
+   "seed": 0,
+   "val_snr": 8.685,
+   "val_mse": 0.135375,
+   "code_usage_nonzero": 26,
+   "code_usage_max": 27,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 1,
+   "bits": 8,
+   "seed": 1,
+   "val_snr": 8.729,
+   "val_mse": 0.133993,
+   "code_usage_nonzero": 32,
+   "code_usage_max": 28,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 1,
+   "bits": 8,
+   "seed": 2,
+   "val_snr": 8.992,
+   "val_mse": 0.126125,
+   "code_usage_nonzero": 46,
+   "code_usage_max": 19,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 2,
+   "bits": 16,
+   "seed": 0,
+   "val_snr": 10.081,
+   "val_mse": 0.098144,
+   "code_usage_nonzero": 27,
+   "code_usage_max": 29,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 2,
+   "bits": 16,
+   "seed": 1,
+   "val_snr": 10.074,
+   "val_mse": 0.098303,
+   "code_usage_nonzero": 26,
+   "code_usage_max": 32,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 2,
+   "bits": 16,
+   "seed": 2,
+   "val_snr": 10.21,
+   "val_mse": 0.095282,
+   "code_usage_nonzero": 37,
+   "code_usage_max": 26,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 4,
+   "bits": 32,
+   "seed": 0,
+   "val_snr": 10.85,
+   "val_mse": 0.082233,
+   "code_usage_nonzero": 8,
+   "code_usage_max": 57,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 4,
+   "bits": 32,
+   "seed": 1,
+   "val_snr": 10.837,
+   "val_mse": 0.082464,
+   "code_usage_nonzero": 9,
+   "code_usage_max": 65,
+   "code_usage_total": 333
+  },
+  {
+   "d": 8,
+   "K": 256,
+   "M": 4,
+   "bits": 32,
+   "seed": 2,
+   "val_snr": 10.817,
+   "val_mse": 0.082853,
+   "code_usage_nonzero": 9,
+   "code_usage_max": 80,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 1,
+   "bits": 8,
+   "seed": 0,
+   "val_snr": 8.927,
+   "val_mse": 0.128018,
+   "code_usage_nonzero": 33,
+   "code_usage_max": 22,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 1,
+   "bits": 8,
+   "seed": 1,
+   "val_snr": 9.261,
+   "val_mse": 0.118561,
+   "code_usage_nonzero": 77,
+   "code_usage_max": 14,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 1,
+   "bits": 8,
+   "seed": 2,
+   "val_snr": 9.195,
+   "val_mse": 0.120355,
+   "code_usage_nonzero": 53,
+   "code_usage_max": 17,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 2,
+   "bits": 16,
+   "seed": 0,
+   "val_snr": 10.232,
+   "val_mse": 0.094804,
+   "code_usage_nonzero": 34,
+   "code_usage_max": 29,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 2,
+   "bits": 16,
+   "seed": 1,
+   "val_snr": 10.285,
+   "val_mse": 0.093657,
+   "code_usage_nonzero": 35,
+   "code_usage_max": 23,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 2,
+   "bits": 16,
+   "seed": 2,
+   "val_snr": 10.227,
+   "val_mse": 0.09491,
+   "code_usage_nonzero": 32,
+   "code_usage_max": 28,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 4,
+   "bits": 32,
+   "seed": 0,
+   "val_snr": 11.176,
+   "val_mse": 0.076286,
+   "code_usage_nonzero": 17,
+   "code_usage_max": 41,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 4,
+   "bits": 32,
+   "seed": 1,
+   "val_snr": 11.226,
+   "val_mse": 0.075398,
+   "code_usage_nonzero": 12,
+   "code_usage_max": 45,
+   "code_usage_total": 333
+  },
+  {
+   "d": 16,
+   "K": 256,
+   "M": 4,
+   "bits": 32,
+   "seed": 2,
+   "val_snr": 11.299,
+   "val_mse": 0.074151,
+   "code_usage_nonzero": 14,
+   "code_usage_max": 34,
+   "code_usage_total": 333
+  }
+ ],
+ "cont_d8": [
+  {
+   "d": 8,
+   "seed": 0,
+   "val_snr": 11.054,
+   "rd": {
+    "1": {
+     "snr": -0.05,
+     "bits": 8,
+     "mse_z": 53.3295
+    },
+    "2": {
+     "snr": 7.41,
+     "bits": 16,
+     "mse_z": 5.198
+    },
+    "4": {
+     "snr": 10.836,
+     "bits": 32,
+     "mse_z": 0.1856
+    }
+   }
+  },
+  {
+   "d": 8,
+   "seed": 1,
+   "val_snr": 10.879,
+   "rd": {
+    "1": {
+     "snr": 0.889,
+     "bits": 8,
+     "mse_z": 57.8491
+    },
+    "2": {
+     "snr": 7.709,
+     "bits": 16,
+     "mse_z": 5.2726
+    },
+    "4": {
+     "snr": 10.663,
+     "bits": 32,
+     "mse_z": 0.2015
+    }
+   }
+  },
+  {
+   "d": 8,
+   "seed": 2,
+   "val_snr": 11.02,
+   "rd": {
+    "1": {
+     "snr": 1.031,
+     "bits": 8,
+     "mse_z": 52.7618
+    },
+    "2": {
+     "snr": 7.497,
+     "bits": 16,
+     "mse_z": 4.8649
+    },
+    "4": {
+     "snr": 10.822,
+     "bits": 32,
+     "mse_z": 0.187
+    }
+   }
+  }
+ ],
+ "elapsed_s": 367.4,
+ "summary": {
+  "vq": {
+   "d8_M1": {
+    "bits": 8,
+    "snr": {
+     "mean": 8.802,
+     "std": 0.136,
+     "n": 3,
+     "values": [
+      8.685,
+      8.729,
+      8.992
+     ]
+    },
+    "usage_nonzero": [
+     26,
+     32,
+     46
+    ]
+   },
+   "d8_M2": {
+    "bits": 16,
+    "snr": {
+     "mean": 10.122,
+     "std": 0.063,
+     "n": 3,
+     "values": [
+      10.081,
+      10.074,
+      10.21
+     ]
+    },
+    "usage_nonzero": [
+     27,
+     26,
+     37
+    ]
+   },
+   "d8_M4": {
+    "bits": 32,
+    "snr": {
+     "mean": 10.835,
+     "std": 0.014,
+     "n": 3,
+     "values": [
+      10.85,
+      10.837,
+      10.817
+     ]
+    },
+    "usage_nonzero": [
+     8,
+     9,
+     9
+    ]
+   },
+   "d16_M1": {
+    "bits": 8,
+    "snr": {
+     "mean": 9.128,
+     "std": 0.144,
+     "n": 3,
+     "values": [
+      8.927,
+      9.261,
+      9.195
+     ]
+    },
+    "usage_nonzero": [
+     33,
+     77,
+     53
+    ]
+   },
+   "d16_M2": {
+    "bits": 16,
+    "snr": {
+     "mean": 10.248,
+     "std": 0.026,
+     "n": 3,
+     "values": [
+      10.232,
+      10.285,
+      10.227
+     ]
+    },
+    "usage_nonzero": [
+     34,
+     35,
+     32
+    ]
+   },
+   "d16_M4": {
+    "bits": 32,
+    "snr": {
+     "mean": 11.234,
+     "std": 0.051,
+     "n": 3,
+     "values": [
+      11.176,
+      11.226,
+      11.299
+     ]
+    },
+    "usage_nonzero": [
+     17,
+     12,
+     14
+    ]
+   }
+  },
+  "cont": {
+   "d8_b1": {
+    "bits": 8,
+    "snr": {
+     "mean": 0.623,
+     "std": 0.48,
+     "n": 3,
+     "values": [
+      -0.05,
+      0.889,
+      1.031
+     ]
+    }
+   },
+   "d8_b2": {
+    "bits": 16,
+    "snr": {
+     "mean": 7.539,
+     "std": 0.126,
+     "n": 3,
+     "values": [
+      7.41,
+      7.709,
+      7.497
+     ]
+    }
+   },
+   "d8_b4": {
+    "bits": 32,
+    "snr": {
+     "mean": 10.774,
+     "std": 0.078,
+     "n": 3,
+     "values": [
+      10.836,
+      10.663,
+      10.822
+     ]
+    }
+   }
+  }
+ }
+}
