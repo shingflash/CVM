@@ -18,7 +18,7 @@ arxiv:
   primary_category: "cs.LG"
   cross_list: ["cs.RO"]          # optional
   comments: "Preprint v1; not peer reviewed. Code and public-safe data: https://github.com/shingflash/CVM"
-  endorsement: "TODO — a first-time arXiv submitter in cs.LG may need endorsement"
+  endorsement: "Not yet endorsed for the cs archive; first-time submitter requirement"
 chinaxiv:
   language: "zh"
   version: "CVM_preprint_v1_zh.pdf"

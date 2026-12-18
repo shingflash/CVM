@@ -28,7 +28,7 @@ Repository: <https://github.com/shingflash/CVM>
    (≈2,600 characters): arXiv's form has an abstract-length limit.**
 4. Suggested category: **cs.LG** (primary), cross-list **cs.RO**.
 5. Select **CC BY 4.0**.
-6. A first-time submitter in cs.LG may need **endorsement**. If prompted, use/adapt `arxiv_endorsement_request.md` and ask a colleague/endorser; the endorsement code is then entered in the arXiv submission form.
+6. A first-time submitter may see: **"You are not endorsed for this archive"** (archive: cs). Click the **request endorsement** link, find an eligible endorser, and use/adapt `arxiv_endorsement_request.md`. The account is `wanqingxiong`; the primary category is cs.LG and the archive is cs. Wait for the endorsement before continuing.
 7. Submit and wait for moderation. arXiv may take a few days.
 8. Send the resulting arXiv ID/URL back so it can be added to the repo README.
 
@@ -60,7 +60,7 @@ Repository: <https://github.com/shingflash/CVM>
    **AI-use disclosure** (AI tools used extensively; AI tools are not authors and
    cannot take responsibility; the human author takes full responsibility).
    Select the matching options in each platform form.
-2. **arXiv endorsement**: likely needed for a first submission in cs.LG; check the arXiv form.
+2. **arXiv endorsement**: the account is currently not endorsed for the cs archive. This is a new-submitter requirement, not a review of the paper; ask an eligible endorser or use another platform first.
 3. **Multiple preprint servers**: before posting to all four, verify each platform's current policy on duplicate/versions and choose a canonical version. A practical pattern is: primary arXiv version + ChinaXiv Chinese version; TechRxiv/Preprints.org as mirrors pointing to the primary. Use the same title/abstract and add "Preprint v1" consistently.
 4. **Raw private corpus**: the public repo intentionally does not include the raw chat blocks. The source log has 1,085 sender IDs and 1,114 group IDs; it contains other people's messages. Do not upload raw chat text to a public repository. If the author wants to release a sanitized/synthetic corpus, decide separately.
 
