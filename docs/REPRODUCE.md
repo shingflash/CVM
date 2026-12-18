@@ -16,6 +16,17 @@ python paper/make_figures.py
 
 输出：`paper/figures/*.png`。
 
+## 1b. 预印本 PDF
+
+```bash
+python paper/make_pdfs.py
+```
+
+需要 `markdown-it-py` 与 Microsoft Edge（Windows）。脚本把
+`paper/CVM_preprint_v1_en.md` / `paper/CVM_preprint_v1_zh.md` 转成 HTML，再由
+Edge 无头模式打印到 `submission/CVM_preprint_v1_en.pdf` /
+`submission/CVM_preprint_v1_zh.pdf`。中间产物在 `submission/_build/`（不上传）。
+
 ## 2. C2 / C3 / C4
 
 - C2 结果与分析：`code/c2/C2_CAMERA_REPORT.md`、`results_c2_camera_early_z100.json`、`summary_c2_camera.json`；脚本 `c2_analyze.py`、`c2_paired_stats.py`。

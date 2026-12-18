@@ -2,7 +2,9 @@
 
 **CVM: Continuous Vector Models for Language and Physical Signals — A Prototype, Negative Results, and an Open Agenda**
 
-> **工作稿 v0.1（2026-12-18）。未经同行评审，不是投稿版本。**
+**熊万清（Wanqing Xiong）** · 赣东学院（Gandong University, Fuzhou, Jiangxi, China） · 2571341282@qq.com
+
+> **Preprint v1（2026-12-18）。未经同行评审，不是期刊录用版本。**
 > 本文把“已跑通、已验证的结果”放前面（第一部分），把“没做到、但可能做到的方向”放后面（第二部分）。
 > 代码、数据、复现脚本与版本记录：<https://github.com/shingflash/CVM>。
 
@@ -16,7 +18,7 @@
 
 **我们不声明** CVM 已经是基础模型、五域统一基准、可预测迁移、端到端闭环控制或顶刊级结果。本文的价值在于：把“连续向量 token”这个想法拆成可复现的接口、数据、协议与失败记录，并给出下一步能够证伪它的实验路线。
 
-**English abstract.** We explore *Continuous Vector Models* (CVM): models whose units are continuous vectors rather than discrete vocabulary ids, shared by language and multi-rate physical sensor streams. Two prototypes are studied: (i) R1-CV, which turns a frozen DeepSeek-R1-Distill-Qwen-1.5B into a continuous-vector I/O model; and (ii) a Spark-based physical testbed with camera, IMU, ambient light/proximity, temperature/humidity and audio streams. We report both positive interface evidence (continuous-vector induction copying: 65.8% top-1 vs 1.2% for an MLP) and negative evidence: next-chunk language prediction does not beat an MLP, learned decoding and general AI benchmarks do not improve, causal physical prediction is outperformed by closed-form ridge regression, equal-bit continuous tokens only have a small advantage at 8 bits, a minimal 3-domain transfer matrix has only one robust cross-domain edge (M→V), and a preregistered predictability study finds no metric that robustly exceeds trivial baselines. An independent dual-camera calibration provides a ~1–2% metric scale consistency check. The first closed-loop control attempt is blocked by an uncontrollable camera autofocus. We make no claim that CVM is a foundation model or that it already enables predictable transfer or closed-loop control; this is a working draft and a reproducible record of what has and has not been established.
+**English abstract.** We explore *Continuous Vector Models* (CVM): models whose units are continuous vectors rather than discrete vocabulary ids, shared by language and multi-rate physical sensor streams. Two prototypes are studied: (i) R1-CV, which turns a frozen DeepSeek-R1-Distill-Qwen-1.5B into a continuous-vector I/O model; and (ii) a Spark-based physical testbed with camera, IMU, ambient light/proximity, temperature/humidity and audio streams. We report both positive interface evidence (continuous-vector induction copying: 65.8% top-1 vs 1.2% for an MLP) and negative evidence: next-chunk language prediction does not beat an MLP, learned decoding and general AI benchmarks do not improve, causal physical prediction is outperformed by closed-form ridge regression, equal-bit continuous tokens only have a small advantage at 8 bits, a minimal 3-domain transfer matrix has only one robust cross-domain edge (M→V), and a preregistered predictability study finds no metric that robustly exceeds trivial baselines. An independent dual-camera calibration provides a ~1–2% metric scale consistency check. The first closed-loop control attempt is blocked by an uncontrollable camera autofocus. We make no claim that CVM is a foundation model or that it already enables predictable transfer or closed-loop control; this preprint is a reproducible record of what has and has not been established.
 
 **关键词**：连续向量；连续 token；JEPA；世界模型；物理交互；传感器；闭环控制；负结果；可复现性。
 
@@ -58,6 +60,10 @@ CVM 的问题是：**如果 token 不是离散词表 id，而是连续向量，�
 **相关工作与本文关系.** R1-CV 的语言侧经验、物理侧的因果归一化、等比特对照和最小迁移矩阵共同构成一个“先测量再下结论”的小规模工作。我们有意不把某一篇外部论文的结论当成自己的结果；所有未验证的联系只放在开放问题中。
 
 ## 3 CVM 的基本原理
+
+![CVM 连续向量接口示意](figures/fig1_cvm_concept.png)
+
+*图 1. CVM 的接口示意：语言侧 R1-CV 与物理侧的连续向量/动作条件预测。当前两条线仍是分开验证的，语言侧尚未接入物理预测器。*
 
 ### 3.1 连续向量 token
 
@@ -137,7 +143,11 @@ R1-CV 的总可训练参数为 8.94 M（LoRA 4.36 M + 适配器 4.72 M，约 1.5
 
 同一批实验还显示：原 R1 的 held-out NLL 4.526 → R1-CV 4.761（ppl 92.4 → 116.9）；MMLU/C-Eval/ARC/HellaSwag 都在 25% 随机线附近，没有通用能力提升。可学习 decoder 试验中，Stage A（真实向量重建）token 准确率约 8.1%、整块完全命中 0.8%；接入 R1-CV 输出的 Stage B/C 更差（token 准确率约 4%，top-1 为 0）。
 
-**结论**：连续向量接口是可行的， R1 的注意力确实可以处理连续向量序列；但“接口可训练”不等于“语义能力提高”。R1-CV 目前是一个接口层概念验证，不是可用的连续向量语言模型。![R1-CV 归纳复制与下一块预测](figures/fig2_r1cv_results.png)
+**结论**：连续向量接口是可行的， R1 的注意力确实可以处理连续向量序列；但“接口可训练”不等于“语义能力提高”。R1-CV 目前是一个接口层概念验证，不是可用的连续向量语言模型。
+
+![R1-CV 归纳复制与下一块预测](figures/fig2_r1cv_results.png)
+
+*图 2. R1-CV 的语言结果：归纳复制 top-1 与真实聊天下一块预测余弦。*
 
 **R1-CV 在物理闭环上的复用**：同一套连续向量 I/O 也被接回摄像头→LED 的物理回路。词表由 45 个连续 token 组成（40 个帧 token：8 个亮度桶 × 5 个动作档位，加上 5 个动作 token），每个 token 是冻结 R1 对短文本的 last hidden、去均值并 L2 归一化；输入过去 W=30 帧，交替输入动作 token 与帧 token，在动作 token 位置监督下一帧 token，推理时自回归 rollout 15 步。结果：验证 R² 0.8308–0.8516，orig2 R² 0.6590–0.6925；闭式 ridge_window 的 orig2 为 0.718，因此 R1-CV 仍未超过 ridge；dist 约 0.55（ridge 0.602），far/close 因亮度/曝光分布漂移失败。样本效率方面，n=250 的 orig2 已达 0.648（全量 0.662），高于同预算的早期离散 75-token（0.394）和 latent d=8（0.516）。这支持“连续向量接口有样本效率信号”，但不支持“它已经是控制器”或“它超过了最佳闭式基线”。
 
@@ -162,7 +172,11 @@ R1-CV 的总可训练参数为 8.94 M（LoRA 4.36 M + 适配器 4.72 M，约 1.5
 **结论**：连续 token 可以学（cont_float 0.6528），但在这个任务上：
 - 低比特预算下对离散 VQ 有小幅优势（B=8），B=16 不显著，B=32 不再占优；
 - 所有 NN 组都低于闭式 `ridge_window`（0.7149）；
-- 这更接近“动作→亮度”的平滑线性映射，闭式线性模型占优，而不是“神经网络越复杂越好”。![C2 因果主表](figures/fig3_c2_causal_results.png)
+- 这更接近“动作→亮度”的平滑线性映射，闭式线性模型占优，而不是“神经网络越复杂越好”。
+
+![C2 因果主表](figures/fig3_c2_causal_results.png)
+
+*图 3. C2 因果 early_z100 主表；所有神经网络组均低于 ridge_window。*
 
 ### 5.3 最小 3 域跨域迁移矩阵（C3）
 
@@ -178,6 +192,8 @@ R1-CV 的总可训练参数为 8.94 M（LoRA 4.36 M + 适配器 4.72 M，约 1.5
 
 ![C3 最小迁移矩阵](figures/fig4_c3_transfer_matrix.png)
 
+*图 4. 最小三域迁移矩阵；只有 M→V 稳健。*
+
 ### 5.4 预注册跨域可预测性检验（C4）
 
 144 个设置-种子点（6 设置 × 3 seeds × 9 有序域对；d=16 不可行，A 域部分设置缺少 probe 窗口），13 个预注册候选度量与 8 个平凡基线。主结果：
@@ -187,7 +203,11 @@ R1-CV 的总可训练参数为 8.94 M（LoRA 4.36 M + 适配器 4.72 M，约 1.5
 - 数据量（source_data_volume）本身显著（p=0.0018，q=0.0072），说明域对之间的数据量是主要混淆。
 - 按预注册口径，没有候选度量能在留出域对排序上稳定超过所有平凡基线。
 
-**结论**：这是阴性结果。我们不事后挑选指标、不把 CKA 的失败归因于“调参不够”；它说明在这份数据和设置下，“用无标签表征几何预测迁移增益”没有成立。![C4 可预测性](figures/fig5_c4_predictability.png)
+**结论**：这是阴性结果。我们不事后挑选指标、不把 CKA 的失败归因于“调参不够”；它说明在这份数据和设置下，“用无标签表征几何预测迁移增益”没有成立。
+
+![C4 可预测性](figures/fig5_c4_predictability.png)
+
+*图 5. C4 预注册可预测性检验：候选度量与平凡基线的 |Spearman ρ|。*
 
 ### 5.5 双机位 1218g 标定与物理失效边界
 
@@ -199,6 +219,8 @@ R1-CV 的总可训练参数为 8.94 M（LoRA 4.36 M + 适配器 4.72 M，约 1.5
 - close/far 轮暴露了相机饱和与远距离动态范围压缩：close 轮的 96–99% 像素饱和，far 轮亮度动态范围被压缩，所有模型 R² 显著下降。它们是物理失效边界，不是模型“再调参”就能克服的。
 
 ![1218g 世界轨迹](figures/fig6_dual_1218g_world_track.png)
+
+*图 6. 双机位 1218g 世界轨迹（208 个内点对）；原始图像与房间环境不公开。*
 
 ### 5.6 结果汇总
 
@@ -291,7 +313,7 @@ CVM 是一个值得继续研究的方向，但本工作只完成了它的前端�
 - **测试台固件/工具**：`code/firmware/`、`code/tools/`；固件 v5/v6/v7 及说明保留。
 - **说明**：很多脚本含本机绝对路径（`C:\Users\25713\...`），复用时需替换路径/COM 口/摄像头索引；完整原始数据的发布边界由 `data/manifest/DATASET_MANIFEST.md` 定义。
 
-## 参考文献（工作稿，待补全）
+## 参考文献（Preprint v1）
 
 1. Y. LeCun. *A Path Towards Autonomous Machine Intelligence*. 2022.
 2. M. Assran et al. *Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture*. CVPR 2023.
@@ -304,4 +326,4 @@ CVM 是一个值得继续研究的方向，但本工作只完成了它的前端�
 9. FISHER: *arXiv:2507.16696*（多采样率工业信号基础模型，据内部文献笔记核对）。
 10. B[FM]^2: *arXiv:2606.20812*（EEG 连续时间流匹配模型，据内部文献笔记核对）。
 
-> 本文为工作稿；以上引用中的预印本条目仍需在正式投稿前按最终 venue 格式逐项核对。未核实的网络说法不进入参考文献。
+> 本文为 Preprint v1；以上引用中的预印本条目仍需在正式投稿前按最终 venue 格式逐项核对。未核实的网络说法不进入参考文献。

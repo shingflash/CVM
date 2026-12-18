@@ -1,14 +1,17 @@
 cff-version: 1.2.0
 message: "Working draft / research software; please cite the repository and the working paper."
 title: "CVM: Continuous Vector Models for Language and Physical Signals"
-version: 0.1
+version: 1.0
 date-released: 2026-12-18
 authors:
-  - name: "CVM contributors"
+  - family-names: "Xiong"
+    given-names: "Wanqing"
+    affiliation: "Gandong University, Fuzhou, Jiangxi, China"
+    email: "2571341282@qq.com"
 repository-code: "https://github.com/shingflash/CVM"
 license: MIT
 abstract: >-
-  A working repository for continuous-vector tokens across language and
+  Preprint v1 repository for continuous-vector tokens across language and
   multi-rate physical sensor streams: R1-CV prototype, Spark physical testbed,
   causal/equal-bit experiments, preregistered negative predictability study,
   dual-camera calibration, and a documented failed first closed-loop attempt.

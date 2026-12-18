@@ -1,0 +1,85 @@
+# CVM Preprint v1 — copy/paste metadata
+# Items marked TODO need the author's confirmation before submission.
+
+version: "preprint-v1"
+date: "2026-12-18"
+title: "CVM: Continuous Vector Models for Language and Physical Signals — A Prototype, Negative Results, and an Open Agenda"
+title_zh: "CVM：语言与物理信号的连续向量模型——一个原型、若干负结果与开放路线"
+author: "Wanqing Xiong"
+author_zh: "熊万清"
+affiliation: "Gandong University, Fuzhou, Jiangxi, China"
+affiliation_zh: "赣东学院"
+email: "2571341282@qq.com"
+orcid: ""                       # optional
+
+# Recommended, but the author must choose/confirm:
+license: "CC BY 4.0 (recommended; TODO confirm)"
+arxiv:
+  primary_category: "cs.LG"
+  cross_list: ["cs.RO"]          # optional
+  comments: "Preprint v1; not peer reviewed. Code and public-safe data: https://github.com/shingflash/CVM"
+  endorsement: "TODO — a first-time arXiv submitter in cs.LG may need endorsement"
+chinaxiv:
+  language: "zh"
+  version: "CVM_preprint_v1_zh.pdf"
+techrxiv:
+  language: "en"
+  version: "CVM_preprint_v1_en.pdf"
+preprints_org:
+  language: "en"
+  version: "CVM_preprint_v1_en.pdf"
+
+code_repository: "https://github.com/shingflash/CVM"
+data_availability: >-
+  The public repository contains code, derived/numeric data, calibration outputs,
+  result JSONs, and the reports. Raw camera/room video, audio, private group-chat
+  blocks, and trained R1-CV weights are not in the public repository.
+conflicts_of_interest: "TODO confirm"
+funding: "TODO confirm"
+ai_use_statement: >-
+  TODO confirm/adapt: AI coding and writing assistants were used during development
+  and manuscript preparation; the author is responsible for all content and claims.
+raw_private_corpus_status: >-
+  Not released. The source log contains messages from 1,085 sender IDs and 1,114
+  group IDs; raw group/private chat content is withheld pending consent and
+  anonymization review.
+
+abstract_en: >-
+  Large language models (LLMs) use discrete tokens as their basic units, whereas
+  physical sensor signals are continuous, multi-rate, and conditioned on actions.
+  CVM (Continuous Vector Model) explores a simple but expensive idea: make the
+  token itself a continuous vector rather than a discrete vocabulary id, and try
+  to share this interface between language and physical signals. This work reports
+  exploratory prototypes in two directions. On the language side, R1-CV turns a
+  frozen DeepSeek-R1-Distill-Qwen-1.5B into a continuous-vector input/output model;
+  on the physical side, we built the Spark (STM32F407) testbed and collected
+  LED-to-camera, IMU, ambient-light/proximity, temperature/humidity, audio, and
+  dual-camera data. R1-CV reaches 65.8% top-1 on induction copying versus 1.2%
+  for an MLP, but does not beat the MLP on real next-block prediction and does not
+  improve learned decoding or general benchmarks. On the physical side, causal
+  prediction is below closed-form ridge (0.6528 vs 0.7149), equal-bit gains are
+  limited, only one of nine cross-domain transfer edges is robust, and a
+  preregistered 144-point predictability study is negative. Dual-camera scale
+  consistency is about 1–2%; the first closed-loop control attempt was blocked by
+  camera autofocus. We do not claim a foundation model, predictable transfer, or
+  a working sensor-to-control loop.
+
+abstract_zh: >-
+  大语言模型（LLM）以离散 token 为基本单位，而物理世界的传感器信号是连续的、多速率的、带动作条件的。CVM（Continuous Vector Model）探索一个简单但代价很高的想法：让 token 本身就是连续向量，而不是离散词表中的一个 id，并尝试让语言与物理信号共享这个接口。
+
+  本工作完成了两个方向的探索性原型。语言侧，R1-CV 把冻结的 DeepSeek-R1-Distill-Qwen-1.5B 改造成连续向量 I/O 模型：文本块经冻结 R1 编码为 1536 维单位向量，模型直接预测下一块向量，不经过 softmax 词表。物理侧，我们搭建了 Spark（STM32F407）传感器测试台，采集了发光二极管→摄像头、IMU、环境光/接近、温湿度、音频和双机位数据，并完成了因果化归一化、等比特对照、最小跨域迁移矩阵和预注册的可预测性检验。R1-CV 的连续向量接口也被复用到物理闭环（val R² 0.83–0.85、orig2 0.66–0.69），但仍低于闭式 ridge（orig2 0.718）。
+
+  结果同时包含正面的接口证据和有约束力的负结果。R1-CV 的归纳复制任务达到 65.8% top-1（同数据 MLP 为 1.2%），说明预训练注意力可以在连续向量序列上执行 token 级计算；但真实文本“下一块预测”没有超过 MLP（cos 0.173 vs 0.176），可学习 decoder 与通用 AI 能力没有改善。物理侧，连续 token 可以学习动作条件预测；但在因果 early_z100 协议下，最好的神经网络 R²（0.6528）低于闭式 ridge_window（0.7149），等比特比较只在 8 bit 预算下显示小幅优势；3×3 迁移矩阵只有机械→视觉（M→V）稳健为正；144 点、预注册的可预测性分析未发现任何表征度量稳定超过数据量等平凡基线。独立内参和尺度锚支持双机位几何标定到约 1–2% 量级，但闭环控制的首轮实验被相机内部自动对焦阻塞，尚未通过稳定目标跟踪验收。
+
+  我们不声明 CVM 已经是基础模型、五域统一基准、可预测迁移、端到端闭环控制或顶刊级结果。本文的价值在于：把“连续向量 token”这个想法拆成可复现的接口、数据、协议与失败记录，并给出下一步能够证伪它的实验路线。
+
+keywords:
+  - continuous representations
+  - continuous tokens
+  - JEPA
+  - world models
+  - physical interaction
+  - sensors
+  - closed-loop control
+  - negative results
+  - reproducibility

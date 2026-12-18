@@ -21,3 +21,4 @@ sample_*.png
 *.ckpt
 *.pkl
 data/__pycache__/
+submission/_build/

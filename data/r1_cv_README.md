@@ -14,3 +14,14 @@
 - 语料来自本地 AstrBot 记忆库，含个人信息，公开前需要脱敏/替换。模型权重只用于本地复现；脚本在 `code/r1_cv/`（`r1_cv.py`、`r1_cv_induction.py`、`decoder_exp.py`）。
 
 结果数字见 `code/r1_cv/REPORT.md`、`r1_cv_results_main.json`、`induction_results_ind.json`、`decoder_results.json`。
+
+## 隐私审查（2026-12-18）
+
+源日志 `lconv_messages.jsonl` 的元数据（未逐条读取正文）显示：51,105 条消息、
+1,085 个不同的 `sender_id`、1,114 个不同的 `group_id`。`chunks.json` 中的文本块
+来自这些对话，包含大量其他群友/私聊对象的发言。因此原始 `chunks.json`、
+`lconv_messages.jsonl` 和训练语料**不进入公开仓库**；token id 用 Qwen tokenizer
+也可还原文本，同样不能当作脱敏版本。当前只发布统计、哈希和代码。
+
+如未来要做公开版，建议先：仅取作者本人撰写且确认不含他人信息的消息、去除标识符、
+人工复核，或使用完全合成的替代语料；不要直接公开原文。

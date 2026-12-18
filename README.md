@@ -1,7 +1,9 @@
 # CVM — Continuous Vector Models
 
-> 工作仓库 / 工作稿（v0.1，2026-12-18）。**不是 foundation model 的宣称，也不是投稿版本。**
-> 论文草稿：[`paper/CVM_working_paper.md`](paper/CVM_working_paper.md)
+> **Preprint v1（2026-12-18）。未经同行评审。不是 foundation model 的宣称。**
+> 作者：熊万清（Wanqing Xiong），赣东学院（Gandong University）
+> 中文预印本：[`paper/CVM_preprint_v1_zh.md`](paper/CVM_preprint_v1_zh.md) · English preprint：[`paper/CVM_preprint_v1_en.md`](paper/CVM_preprint_v1_en.md)
+> PDF：[中文](submission/CVM_preprint_v1_zh.pdf) · [English](submission/CVM_preprint_v1_en.pdf)
 
 CVM 探索一个想法：把模型的 token 从离散词表 id 改为**连续向量**，并让语言与多速率物理传感器信号共享这个接口。仓库记录我们已跑通的接口、物理测试台、受控实验、负结果和没做到的方向。
 
@@ -27,9 +29,18 @@ CVM 探索一个想法：把模型的 token 从离散词表 id 改为**连续向
 
 ```text
 paper/
-  CVM_working_paper.md     # 中文工作稿（含英文摘要）
-  figures/                 # 论文图（由 paper/make_figures.py 生成）
+  CVM_preprint_v1_zh.md    # 中文预印本 v1（含英文摘要）
+  CVM_preprint_v1_en.md    # English preprint v1
+  make_figures.py          # 生成 figures/
+  make_pdfs.py             # Markdown → HTML → PDF（依赖 Edge）
+  figures/                 # 论文图
   reports/                 # M1/C1 pilot/预注册等进展报告
+submission/
+  CVM_preprint_v1_en.pdf   # arXiv / TechRxiv / Preprints.org 可用的英文 PDF
+  CVM_preprint_v1_zh.pdf   # ChinaXiv 可用的中文 PDF
+  README.md                # 四平台所需信息与提交前检查
+  metadata.yml             # 标题/作者/摘要/关键词/分类/许可等可复制字段
+  arxiv_endorsement_request.md
 code/
   r1_cv/                   # 语言侧 R1-CV、归纳复制、decoder 实验
   latent_r1/               # 连续 latent / R1-CV 物理闭环与基线
@@ -63,6 +74,12 @@ docs/
 python paper/make_figures.py
 ```
 
+重新生成预印本 PDF（需要 markdown-it-py 和 Microsoft Edge）：
+
+```bash
+python paper/make_pdfs.py
+```
+
 很多脚本含原始机器的绝对路径（`C:\Users\25713\...`）、COM 口或摄像头索引；复用时需要替换为本机设置。R1-CV 训练权重和私有语料未放入仓库，完整训练需自备模型和语料。
 
 ## 相关仓库
@@ -72,10 +89,10 @@ python paper/make_figures.py
 
 ## License
 
-MIT（`LICENSE`）。作者/贡献者：CVM contributors / shingflash。
+代码采用 MIT（`LICENSE`）。论文预印本版权归作者所有，平台发布时选择许可证；建议 CC BY 4.0。
 
 ---
 
 ### English summary
 
-CVM studies **continuous-vector tokens** instead of discrete vocabulary ids for both language and multi-rate physical sensor streams. This repository contains a working draft, the R1-CV language prototype, the Spark physical testbed, causal/equal-bit experiments, a preregistered (negative) predictability study, a dual-camera calibration estimate (~1–2% scale consistency), and a documented failed first attempt at closed-loop control. It is **not** a foundation model, does not claim predictable cross-domain transfer or a working sensor-to-control loop, and excludes private raw video/audio/chat data. See the paper and `docs/` for the exact claims and limitations.
+CVM studies **continuous-vector tokens** instead of discrete vocabulary ids for both language and multi-rate physical sensor streams. This repository contains Preprint v1 (Chinese and English), the R1-CV language prototype, the Spark physical testbed, causal/equal-bit experiments, a preregistered (negative) predictability study, a dual-camera calibration estimate (~1–2% scale consistency), and a documented failed first attempt at closed-loop control. It is **not** a foundation model, does not claim predictable cross-domain transfer or a working sensor-to-control loop, and excludes private raw video/audio/chat data. See the paper and `docs/` for the exact claims and limitations.

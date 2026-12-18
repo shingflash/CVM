@@ -1,6 +1,6 @@
 # CVM 当前状态（2026-12-18）
 
-> 工作稿。**不是** foundation model / 闭环控制 / 投稿成稿的声明。
+> Preprint v1（2026-12-18）。**不是** foundation model / 闭环控制 / 顶刊录用的声明。
 
 ## 已完成
 
@@ -30,4 +30,4 @@
 2. 但现有证据不支持“连续 token 全面优于离散/闭式基线”“可预测跨域迁移”“五域基础模型”；
 3. 闭环控制与语义 token 融合是下一步研究问题，不是已经成立的结果。
 
-完整论证见 [`paper/CVM_working_paper.md`](../paper/CVM_working_paper.md)。
+完整论证见 [`paper/CVM_preprint_v1_zh.md`](../paper/CVM_preprint_v1_zh.md) 与 [`paper/CVM_preprint_v1_en.md`](../paper/CVM_preprint_v1_en.md)。
