@@ -4,6 +4,7 @@
 > 作者：熊万清（Wanqing Xiong），赣东学院（Gandong University）
 > 中文预印本：[`paper/CVM_preprint_v1_zh.md`](paper/CVM_preprint_v1_zh.md) · English preprint：[`paper/CVM_preprint_v1_en.md`](paper/CVM_preprint_v1_en.md)
 > PDF：[中文](submission/CVM_preprint_v1_zh.pdf) · [English](submission/CVM_preprint_v1_en.pdf)
+> GitHub release：[`preprint-v1`](https://github.com/shingflash/CVM/releases/tag/preprint-v1) · 四平台提交包：[`submission/README.md`](submission/README.md)（平台上传需作者本人登录；链接待提交后补）
 
 CVM 探索一个想法：把模型的 token 从离散词表 id 改为**连续向量**，并让语言与多速率物理传感器信号共享这个接口。仓库记录我们已跑通的接口、物理测试台、受控实验、负结果和没做到的方向。
 
